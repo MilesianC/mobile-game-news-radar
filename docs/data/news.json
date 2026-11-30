@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T11:23:58.786693+08:00",
+  "generated_at": "2026-11-30T11:51:21.047119+08:00",
   "days": 30,
   "retention_days": 14,
   "include_non_chinese": false,
   "date_window": {
-    "start": "2026-11-28T00:00:00+08:00",
-    "end": "2026-11-29T00:00:00+08:00"
+    "start": "2026-11-29T00:00:00+08:00",
+    "end": "2026-11-30T00:00:00+08:00"
   },
   "translation": {
     "enabled": true,
@@ -40,7 +40,7 @@
       "language": "ja"
     }
   ],
-  "count": 37,
+  "count": 35,
   "items": [
     {
       "id": "953fec249a56",
@@ -1878,117 +1878,7 @@
       "translation_status": "source_is_chinese",
       "translated_from_title": "回合制寵物 MMORPG《執筆山河誌》宣布將於 11 月 22 日展開公測",
       "translation_version": 2
-    },
-    {
-      "id": "b024199a50a3",
-      "title": "ヤンキーサバイバー 転生したら平成ヤンキーだった件：配信日決定",
-      "link": "https://appmedia.jp/newgame/80528752",
-      "summary": "スマホゲーム配信カレンダー更新。2026年11月16日(月) 【配信日決定】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-11-16T00:00:00+08:00",
-      "score": 71.1,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "ヤンキーサバイバー 転生したら平成ヤンキーだった件",
-        "release_time": "2026年11月19日",
-        "official_site": "https://yansaba.7grp.co.jp/",
-        "x_link": "https://x.com/yansaba_4649",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "配信日決定",
-          "配信日"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2026/10/img_643570_1_result.webp",
-      "title_zh": "不良少年幸存者 转生后发现自己成了平成年代的不良少年：发售日期确定",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年11月16日，发售日期确定。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "ヤンキーサバイバー 転生したら平成ヤンキーだった件：配信日決定",
-      "translation_version": 2
-    },
-    {
-      "id": "508a90789941",
-      "title": "アイルレイダー：事前登録開始",
-      "link": "https://appmedia.jp/newgame/80565514",
-      "summary": "スマホゲーム配信カレンダー更新。2026年11月16日(月) 【事前登録開始】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-11-16T00:00:00+08:00",
-      "score": 71.1,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "アイルレイダー",
-        "release_time": "待定",
-        "official_site": "https://g123.jp/game/island",
-        "x_link": "https://x.com/g123_jp",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "事前登録",
-          "事前登録"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2026/11/main-31_result.webp",
-      "title_zh": "空岛掠夺者：开启事前预约",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年11月16日，开启事前预约。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "アイルレイダー：事前登録開始",
-      "translation_version": 2
     }
   ],
-  "errors": [
-    {
-      "source": "qooapp",
-      "url": "https://news.qoo-app.com/feed",
-      "error": "no element found: line 1, column 0"
-    }
-  ]
+  "errors": []
 }
