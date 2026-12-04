@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:54:53.686746+08:00",
+  "generated_at": "2026-12-04T19:21:48.843643+08:00",
   "days": 30,
   "retention_days": 14,
   "include_non_chinese": false,
@@ -40,7 +40,7 @@
       "language": "ja"
     }
   ],
-  "count": 28,
+  "count": 25,
   "items": [
     {
       "id": "f5fd635de952",
@@ -1345,173 +1345,6 @@
       "summary_zh": "鷹角網路於 21 日公開旗下多平台行動遊戲《明日方舟：終末地》全新版本+2.0 大型更新「穿越甚大蘑境與你相逢」內容，預計 11 月 25 日開啟。 武陵的故事結束後，遊戲將迎來風格較活潑的全新版本。 先鋒／自然 長柄武器（長槍）力量提升／自然傷害提升／流轉",
       "translation_status": "source_is_chinese",
       "translated_from_title": "《明日方舟：終末地》全新版本11/25開啟 統一布丁合作即將開跑",
-      "translation_version": 2
-    },
-    {
-      "id": "56321ba5b810",
-      "title": "《寶可夢》開發商新作《雨過天晴少女》公開主要角色、二次創作與實況直播相關規範",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=315365",
-      "summary": "株式會社 Game Freak（總部：東京都千代田區，代表董事：田尻智）宣布，預計於今年冬季推出的全新手機遊戲《雨過天晴少女》（暫譯，雨のちハレ女，iOS／Android 雙平台發行作品），已於官方網站公開主要角色及二次創作規範等詳細資訊。 《雨過天晴少女》登場主要角色一覽。所屬地區與學校亦同步公開....",
-      "source": {
-        "id": "bahamut",
-        "name": "巴哈姆特 GNN",
-        "language": "zh-Hant",
-        "region_focus": "tw-hk-mo",
-        "allow_non_chinese": false
-      },
-      "published_at": "2026-11-20T17:25:52+08:00",
-      "score": 71.1,
-      "status": "unreleased candidate",
-      "regions": [
-        "tw-hk-mo"
-      ],
-      "game": {
-        "name": "寶可夢",
-        "release_time": "今年冬季",
-        "official_site": "",
-        "x_link": "",
-        "servers": [
-          {
-            "name": "台港澳",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "android",
-          "ios",
-          "手機遊戲",
-          "手機"
-        ],
-        "unreleased": [
-          "預計",
-          "公開"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://p2.bahamut.com.tw/B/2KU/09/a4e14dd78dbc86ccc2b48363c9216nh5.JPG",
-      "title_zh": "《寶可夢》開發商新作《雨過天晴少女》公開主要角色、二次創作與實況直播相關規範",
-      "summary_zh": "株式會社 Game Freak（總部：東京都千代田區，代表董事：田尻智）宣布，預計於今年冬季推出的全新手機遊戲《雨過天晴少女》（暫譯，雨のちハレ女，iOS／Android 雙平台發行作品），已於官方網站公開主要角色及二次創作規範等詳細資訊。 《雨過天晴少女》登場主要角色一覽。所屬地區與學校亦同步公開....",
-      "translation_status": "source_is_chinese",
-      "translated_from_title": "《寶可夢》開發商新作《雨過天晴少女》公開主要角色、二次創作與實況直播相關規範",
-      "translation_version": 2
-    },
-    {
-      "id": "dfe53957f0f9",
-      "title": "女性向 AI Agent《Evoll.ai》台灣首次封測招募開跑 體驗虛擬角色走進現實生活的陪伴方式",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=315362",
-      "summary": "女性向 AI Agent《Evoll.ai》宣布，台灣首次封閉測試現已開放報名，預計於 11 月 28 日至 12 月 4 日展開測試。官方表示，本次招募開放年滿 18 歲、使用 iOS 裝置的台灣用戶參與，即日起至 11 月 24 日 24:00 止，可填寫招募問卷報名，搶先體驗虛擬角色走進現實生活的陪伴方式....",
-      "source": {
-        "id": "bahamut",
-        "name": "巴哈姆特 GNN",
-        "language": "zh-Hant",
-        "region_focus": "tw-hk-mo",
-        "allow_non_chinese": false
-      },
-      "published_at": "2026-11-20T17:00:42+08:00",
-      "score": 74.7,
-      "status": "unreleased candidate",
-      "regions": [
-        "tw-hk-mo"
-      ],
-      "game": {
-        "name": "Evoll.ai",
-        "release_time": "預計於 11 月 28 日",
-        "official_site": "",
-        "x_link": "",
-        "servers": [
-          {
-            "name": "台港澳",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "ios"
-        ],
-        "unreleased": [
-          "預計",
-          "封測",
-          "封測招募",
-          "封閉測試"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://p2.bahamut.com.tw/B/2KU/80/7eabb55aeb4a7b00c3cd19170a216mo5.JPG",
-      "title_zh": "女性向 AI Agent《Evoll.ai》台灣首次封測招募開跑 體驗虛擬角色走進現實生活的陪伴方式",
-      "summary_zh": "女性向 AI Agent《Evoll.ai》宣布，台灣首次封閉測試現已開放報名，預計於 11 月 28 日至 12 月 4 日展開測試。官方表示，本次招募開放年滿 18 歲、使用 iOS 裝置的台灣用戶參與，即日起至 11 月 24 日 24:00 止，可填寫招募問卷報名，搶先體驗虛擬角色走進現實生活的陪伴方式....",
-      "translation_status": "source_is_chinese",
-      "translated_from_title": "女性向 AI Agent《Evoll.ai》台灣首次封測招募開跑 體驗虛擬角色走進現實生活的陪伴方式",
-      "translation_version": 2
-    },
-    {
-      "id": "000a3e7292d2",
-      "title": "《黎明再現》×《沙丘：第三部》跨界聯動登場 黃沙襲捲末日、香料爭奪戰一觸即發",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=315360",
-      "summary": "由全球知名遊戲開發商 IGG 研發、台灣幻想娛樂獨家代理的喪屍題材末日生存即時策略手遊《黎明再現》，即將攜手經典科幻電影系列《沙丘》的最新續作《沙丘：第三部》，展開重量級跨界聯動。隨著電影預計於 2026 年 12 月起在全球陸續上映，沙丘宇宙的經典元素也將正式融入《黎明再現》的末日世界。 ....",
-      "source": {
-        "id": "bahamut",
-        "name": "巴哈姆特 GNN",
-        "language": "zh-Hant",
-        "region_focus": "tw-hk-mo",
-        "allow_non_chinese": false
-      },
-      "published_at": "2026-11-20T16:49:27+08:00",
-      "score": 82.8,
-      "status": "region-gap candidate",
-      "regions": [
-        "global",
-        "tw-hk-mo"
-      ],
-      "game": {
-        "name": "黎明再現",
-        "release_time": "",
-        "official_site": "",
-        "x_link": "",
-        "servers": [
-          {
-            "name": "全球",
-            "url": ""
-          },
-          {
-            "name": "台港澳",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "手遊"
-        ],
-        "unreleased": [
-          "預計"
-        ],
-        "region": [
-          "全球"
-        ],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://p2.bahamut.com.tw/B/2KU/71/c212f70a71ee18b432ce823270216mf5.JPG",
-      "title_zh": "《黎明再現》×《沙丘：第三部》跨界聯動登場 黃沙襲捲末日、香料爭奪戰一觸即發",
-      "summary_zh": "由全球知名遊戲開發商 IGG 研發、台灣幻想娛樂獨家代理的喪屍題材末日生存即時策略手遊《黎明再現》，即將攜手經典科幻電影系列《沙丘》的最新續作《沙丘：第三部》，展開重量級跨界聯動。隨著電影預計於 2026 年 12 月起在全球陸續上映，沙丘宇宙的經典元素也將正式融入《黎明再現》的末日世界。 ....",
-      "translation_status": "source_is_chinese",
-      "translated_from_title": "《黎明再現》×《沙丘：第三部》跨界聯動登場 黃沙襲捲末日、香料爭奪戰一觸即發",
       "translation_version": 2
     }
   ],
