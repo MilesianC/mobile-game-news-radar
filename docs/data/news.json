@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T11:59:04.859694+08:00",
+  "generated_at": "2026-12-06T11:37:14.226835+08:00",
   "days": 30,
   "retention_days": 14,
   "include_non_chinese": false,
   "date_window": {
-    "start": "2026-12-04T00:00:00+08:00",
-    "end": "2026-12-05T00:00:00+08:00"
+    "start": "2026-12-05T00:00:00+08:00",
+    "end": "2026-12-06T00:00:00+08:00"
   },
   "translation": {
     "enabled": true,
@@ -40,7 +40,7 @@
       "language": "ja"
     }
   ],
-  "count": 27,
+  "count": 26,
   "items": [
     {
       "id": "d1bf25769769",
@@ -1404,58 +1404,6 @@
       "summary_zh": "AppMedia 新作手游日历更新：2026年11月24日，CBT参加者募集中。",
       "translation_status": "translated_fallback_curated",
       "translated_from_title": "チェイシング・カレイドライダー：CBT参加者募集中",
-      "translation_version": 2
-    },
-    {
-      "id": "734cfb1c9560",
-      "title": "《明日方舟：終末地》全新版本11/25開啟 統一布丁合作即將開跑",
-      "link": "https://www.4gamers.com.tw/news/detail/83443/arknights-endfield-new-version-2-point-zero-release-in-25-november",
-      "summary": "鷹角網路於 21 日公開旗下多平台行動遊戲《明日方舟：終末地》全新版本+2.0 大型更新「穿越甚大蘑境與你相逢」內容，預計 11 月 25 日開啟。 武陵的故事結束後，遊戲將迎來風格較活潑的全新版本。 先鋒／自然 長柄武器（長槍）力量提升／自然傷害提升／流轉",
-      "source": {
-        "id": "4gamers",
-        "name": "4Gamers",
-        "language": "zh-Hant",
-        "region_focus": "tw-hk-mo",
-        "allow_non_chinese": false
-      },
-      "published_at": "2026-11-22T00:39:45+08:00",
-      "score": 59.2,
-      "status": "unreleased candidate",
-      "regions": [
-        "tw-hk-mo"
-      ],
-      "game": {
-        "name": "明日方舟：終末地",
-        "release_time": "預計 11 月 25 日",
-        "official_site": "",
-        "x_link": "",
-        "servers": [
-          {
-            "name": "台港澳",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "行動遊戲"
-        ],
-        "unreleased": [
-          "預計",
-          "公開"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://img.4gamers.com.tw/news-image/8123d536-5300-4216-933b-10f8f1819620.jpg",
-      "title_zh": "《明日方舟：終末地》全新版本11/25開啟 統一布丁合作即將開跑",
-      "summary_zh": "鷹角網路於 21 日公開旗下多平台行動遊戲《明日方舟：終末地》全新版本+2.0 大型更新「穿越甚大蘑境與你相逢」內容，預計 11 月 25 日開啟。 武陵的故事結束後，遊戲將迎來風格較活潑的全新版本。 先鋒／自然 長柄武器（長槍）力量提升／自然傷害提升／流轉",
-      "translation_status": "source_is_chinese",
-      "translated_from_title": "《明日方舟：終末地》全新版本11/25開啟 統一布丁合作即將開跑",
       "translation_version": 2
     }
   ],
