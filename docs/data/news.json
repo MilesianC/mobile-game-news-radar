@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T18:58:05.445262+08:00",
+  "generated_at": "2026-12-11T19:51:45.302332+08:00",
   "days": 30,
   "retention_days": 14,
   "include_non_chinese": false,
   "date_window": {
-    "start": "2026-12-09T00:00:00+08:00",
-    "end": "2026-12-10T00:00:00+08:00"
+    "start": "2026-12-10T00:00:00+08:00",
+    "end": "2026-12-11T00:00:00+08:00"
   },
   "translation": {
     "enabled": true,
@@ -40,8 +40,59 @@
       "language": "ja"
     }
   ],
-  "count": 20,
+  "count": 16,
   "items": [
+    {
+      "id": "2f598ca2fdbe",
+      "title": "World Rivals Pickleball：CBT参加者募集中",
+      "link": "https://appmedia.jp/newgame/80644831",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月10日(木) 【CBT参加者募集中】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-10T00:00:00+08:00",
+      "score": 69.3,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "World Rivals Pickleball",
+        "release_time": "预计 2027年初旬",
+        "official_site": "https://worldrivalspickleball.com/",
+        "x_link": "https://x.com/WorldRivals_JP",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "cbt"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/main_result-59.webp",
+      "title_zh": "世界匹克球锦标赛：CBT参加者募集中",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月10日，CBT参加者募集中。",
+      "translation_status": "translated_fallback_curated",
+      "translated_from_title": "World Rivals Pickleball：CBT参加者募集中",
+      "translation_version": 2
+    },
     {
       "id": "097c448c97da",
       "title": "前《少女前線》團隊新作《無限速》首發PV並招募封測 名車化身輪滑美少女飆速打怪",
@@ -835,267 +886,6 @@
       "summary_zh": "AppMedia 新作手游日历更新：2026年12月2日，CBT参加者募集中。",
       "translation_status": "translated_fallback_curated",
       "translated_from_title": "太閤立志伝 乱世立身録：CBT参加者募集中",
-      "translation_version": 2
-    },
-    {
-      "id": "953fec249a56",
-      "title": "《菇菇》系列完全新作《冒險客棧 菇菇亭》開放預先註冊 預定 12 月正式上市",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=315740",
-      "summary": "智慧型手機遊戲《菇菇栽培研究室》系列的開發商 Beeworks Co., Ltd 宣布，全新手機遊戲《冒險客棧 菇菇亭》現已於 App Store 及 Google Play 開放預先註冊。遊戲預定於 2026 年 12 月推出。 ....",
-      "source": {
-        "id": "bahamut",
-        "name": "巴哈姆特 GNN",
-        "language": "zh-Hant",
-        "region_focus": "tw-hk-mo",
-        "allow_non_chinese": false
-      },
-      "published_at": "2026-11-27T17:56:20+08:00",
-      "score": 69.3,
-      "status": "unreleased candidate",
-      "regions": [
-        "tw-hk-mo"
-      ],
-      "game": {
-        "name": "菇菇",
-        "release_time": "",
-        "official_site": "",
-        "x_link": "",
-        "servers": [
-          {
-            "name": "台港澳",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "app store",
-          "google play",
-          "手機遊戲",
-          "手機"
-        ],
-        "unreleased": [
-          "預定"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://p2.bahamut.com.tw/B/2KU/13/c53abb8939a2d7f911050879fa219qp5.WEBP",
-      "title_zh": "《菇菇》系列完全新作《冒險客棧 菇菇亭》開放預先註冊 預定 12 月正式上市",
-      "summary_zh": "智慧型手機遊戲《菇菇栽培研究室》系列的開發商 Beeworks Co., Ltd 宣布，全新手機遊戲《冒險客棧 菇菇亭》現已於 App Store 及 Google Play 開放預先註冊。遊戲預定於 2026 年 12 月推出。 ....",
-      "translation_status": "source_is_chinese",
-      "translated_from_title": "《菇菇》系列完全新作《冒險客棧 菇菇亭》開放預先註冊 預定 12 月正式上市",
-      "translation_version": 2
-    },
-    {
-      "id": "b8544edf68f7",
-      "title": "三國志 戦棋版：事前登録60万突破",
-      "link": "https://appmedia.jp/newgame/80384494",
-      "summary": "スマホゲーム配信カレンダー更新。2026年11月27日(金) 【事前登録60万突破】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-11-27T00:00:00+08:00",
-      "score": 71.1,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "三國志 戦棋版",
-        "release_time": "2026年12月1日",
-        "official_site": "https://sangokushi-senkiban.qookkagames.jp/",
-        "x_link": "https://x.com/sgs_senkiban",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "事前登録",
-          "事前登録"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2026/09/sangokushi-senki_result.webp",
-      "title_zh": "三国志 战棋版：事前预约突破 60 万",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年11月27日，事前预约突破 60 万。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "三國志 戦棋版：事前登録60万突破",
-      "translation_version": 2
-    },
-    {
-      "id": "d2374973a000",
-      "title": "KAWAII LAB. リズム研究中！：事前登録開始",
-      "link": "https://appmedia.jp/newgame/80193439",
-      "summary": "スマホゲーム配信カレンダー更新。2026年11月27日(金) 【事前登録開始】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-11-27T00:00:00+08:00",
-      "score": 71.1,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "KAWAII LAB. リズム研究中！",
-        "release_time": "待定",
-        "official_site": "https://kawaiilab-rhythm-kenkyuchu.com/",
-        "x_link": "https://x.com/kawaiilab_game",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "事前登録",
-          "事前登録"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2026/07/kawaiilab-kv_result.webp",
-      "title_zh": "KAWAII LAB. 正在研究节奏！：开启事前预约",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年11月27日，开启事前预约。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "KAWAII LAB. リズム研究中！：事前登録開始",
-      "translation_version": 2
-    },
-    {
-      "id": "ed2365aeef12",
-      "title": "アルカナディア - Gleam Gatherers -：事前登録開始",
-      "link": "https://appmedia.jp/newgame/80079973",
-      "summary": "スマホゲーム配信カレンダー更新。2026年11月27日(金) 【事前登録開始】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-11-27T00:00:00+08:00",
-      "score": 71.1,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "アルカナディア - Gleam Gatherers -",
-        "release_time": "预计 2026年",
-        "official_site": "https://www.arcanadea-agg.com/",
-        "x_link": "https://x.com/Arcanadea_Game",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "事前登録",
-          "事前登録"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2026/06/arcanadea_result.webp",
-      "title_zh": "阿尔卡纳迪亚 - Gleam Gatherers -：开启事前预约",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年11月27日，开启事前预约。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "アルカナディア - Gleam Gatherers -：事前登録開始",
-      "translation_version": 2
-    },
-    {
-      "id": "0ddb20456869",
-      "title": "混血のカレコレ ミラーラッシュ：配信時期決定",
-      "link": "https://appmedia.jp/newgame/80316055",
-      "summary": "スマホゲーム配信カレンダー更新。2026年11月20日(金) 【配信時期決定】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-11-27T00:00:00+08:00",
-      "score": 69.3,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "混血のカレコレ ミラーラッシュ",
-        "release_time": "预计 2026年12月上旬",
-        "official_site": "https://karemirajp.karekore.net/game/",
-        "x_link": "https://x.com/karemiraJP",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "配信時期決定"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2026/08/karemira_result.webp",
-      "title_zh": "混血的卡雷科雷 镜之狂暴：发售时间确定",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年11月20日，发售时间确定。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "混血のカレコレ ミラーラッシュ：配信時期決定",
       "translation_version": 2
     }
   ],
