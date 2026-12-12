@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T19:51:45.302332+08:00",
+  "generated_at": "2026-12-12T20:02:01.852181+08:00",
   "days": 30,
   "retention_days": 14,
   "include_non_chinese": false,
   "date_window": {
-    "start": "2026-12-10T00:00:00+08:00",
-    "end": "2026-12-11T00:00:00+08:00"
+    "start": "2026-12-11T00:00:00+08:00",
+    "end": "2026-12-12T00:00:00+08:00"
   },
   "translation": {
     "enabled": true,
@@ -40,8 +40,166 @@
       "language": "ja"
     }
   ],
-  "count": 16,
+  "count": 19,
   "items": [
+    {
+      "id": "2552dd94a32c",
+      "title": "台灣原創團隊首款作品《我的異能學院 : 對決》明年將於 iOS / Android 雙平台推出",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=316700",
+      "summary": "台灣獨立遊戲團隊 Stitches Games 歷經多時研發，即將於 2027 年推出首款作品《我的異能學院：對決》（英文名：ESPER ACADEMY: RIVALS）。官方表示，本作主打將消除遊戲的爽快感與即時對戰結合，讓玩家在每一次對決當中除了要思考出招策略外，還得面臨時間減少與血量的雙重壓力，徹底激發腎....",
+      "source": {
+        "id": "bahamut",
+        "name": "巴哈姆特 GNN",
+        "language": "zh-Hant",
+        "region_focus": "tw-hk-mo",
+        "allow_non_chinese": false
+      },
+      "published_at": "2026-12-11T18:30:59+08:00",
+      "score": 69.3,
+      "status": "unreleased candidate",
+      "regions": [
+        "tw-hk-mo"
+      ],
+      "game": {
+        "name": "我的異能學院 : 對決",
+        "release_time": "",
+        "official_site": "",
+        "x_link": "",
+        "servers": [
+          {
+            "name": "台港澳",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "android",
+          "ios"
+        ],
+        "unreleased": [
+          "將於"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://p2.bahamut.com.tw/B/2KU/73/e944f17d657402f538f45d98fe21hfd5.PNG",
+      "title_zh": "台灣原創團隊首款作品《我的異能學院 : 對決》明年將於 iOS / Android 雙平台推出",
+      "summary_zh": "台灣獨立遊戲團隊 Stitches Games 歷經多時研發，即將於 2027 年推出首款作品《我的異能學院：對決》（英文名：ESPER ACADEMY: RIVALS）。官方表示，本作主打將消除遊戲的爽快感與即時對戰結合，讓玩家在每一次對決當中除了要思考出招策略外，還得面臨時間減少與血量的雙重壓力，徹底激發腎....",
+      "translation_status": "source_is_chinese",
+      "translated_from_title": "台灣原創團隊首款作品《我的異能學院 : 對決》明年將於 iOS / Android 雙平台推出",
+      "translation_version": 2
+    },
+    {
+      "id": "64dfb4fc1d48",
+      "title": "封測後十年再現PC版面貌 Cygames正式發表《LOST ORDER 落世循跡》 Steam 2027 登場",
+      "link": "https://www.4gamers.com.tw/news/detail/83902/cygames-revives-lost-order-rpg-2027",
+      "summary": "《賽馬娘》、《碧藍幻想》開發商 Cygames 於遊戲大獎 2026 期間揭露《LOST ORDER 落世循跡》新預告影片， PC Steam 商店頁面同步公開預定於 2027 年推出，並採用基本遊玩免費制，本作為此前於 2017 結束封測的手機遊戲，但畫面已經完全進化為家用主機水準的電影級 RPG。",
+      "source": {
+        "id": "4gamers",
+        "name": "4Gamers",
+        "language": "zh-Hant",
+        "region_focus": "tw-hk-mo",
+        "allow_non_chinese": false
+      },
+      "published_at": "2026-12-11T14:47:43+08:00",
+      "score": 62.2,
+      "status": "unreleased candidate",
+      "regions": [
+        "tw-hk-mo"
+      ],
+      "game": {
+        "name": "LOST ORDER 落世循跡",
+        "release_time": "",
+        "official_site": "",
+        "x_link": "",
+        "servers": [
+          {
+            "name": "台港澳",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "手機遊戲",
+          "手機"
+        ],
+        "unreleased": [
+          "預定",
+          "公開",
+          "發表",
+          "封測"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://img.4gamers.com.tw/news-image/03ff39f1-a74e-4874-960c-9b603a35705a.jpg",
+      "title_zh": "封測後十年再現PC版面貌 Cygames正式發表《LOST ORDER 落世循跡》 Steam 2027 登場",
+      "summary_zh": "《賽馬娘》、《碧藍幻想》開發商 Cygames 於遊戲大獎 2026 期間揭露《LOST ORDER 落世循跡》新預告影片， PC Steam 商店頁面同步公開預定於 2027 年推出，並採用基本遊玩免費制，本作為此前於 2017 結束封測的手機遊戲，但畫面已經完全進化為家用主機水準的電影級 RPG。",
+      "translation_status": "source_is_chinese",
+      "translated_from_title": "封測後十年再現PC版面貌 Cygames正式發表《LOST ORDER 落世循跡》 Steam 2027 登場",
+      "translation_version": 2
+    },
+    {
+      "id": "835af3d59247",
+      "title": "ロストオーダー：配信時期決定",
+      "link": "https://appmedia.jp/newgame/80649676",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月11日(金) 【配信時期決定】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "score": 69.3,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "ロストオーダー",
+        "release_time": "预计 2027年",
+        "official_site": "https://lostorder.global/ja/",
+        "x_link": "https://x.com/lostorder_jp",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "配信時期決定"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/LOST-ORDER_result.webp",
+      "title_zh": "流失订单：发售时间确定",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月11日，发售时间确定。",
+      "translation_status": "translated_fallback_curated",
+      "translated_from_title": "ロストオーダー：配信時期決定",
+      "translation_version": 2
+    },
     {
       "id": "2f598ca2fdbe",
       "title": "World Rivals Pickleball：CBT参加者募集中",
