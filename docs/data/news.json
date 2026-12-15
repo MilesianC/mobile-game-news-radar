@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T18:21:13.397715+08:00",
+  "generated_at": "2026-12-16T00:19:02.557300+08:00",
   "days": 30,
   "retention_days": 14,
   "include_non_chinese": false,
   "date_window": {
-    "start": "2026-12-13T00:00:00+08:00",
-    "end": "2026-12-14T00:00:00+08:00"
+    "start": "2026-12-15T00:00:00+08:00",
+    "end": "2026-12-16T00:00:00+08:00"
   },
   "translation": {
     "enabled": true,
@@ -40,8 +40,166 @@
       "language": "ja"
     }
   ],
-  "count": 19,
+  "count": 17,
   "items": [
+    {
+      "id": "a698fa210d6a",
+      "title": "《鬼滅之刃 血風劍戟手遊》釋出最新宣傳影片 預定 2027 年春季上市",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=316858",
+      "summary": "在今晚播出的「鬼殺隊報 特別版 -『鬼滅之刃』手機遊戲最新情報 SP-」中，由 Aniplex Inc 發行、GungHo Online Entertainment, Inc. 開發的《鬼滅之刃 血風劍戟手遊》公布了最新宣傳影片，並預告遊戲將於 2027 年春季上市。 &n....",
+      "source": {
+        "id": "bahamut",
+        "name": "巴哈姆特 GNN",
+        "language": "zh-Hant",
+        "region_focus": "tw-hk-mo",
+        "allow_non_chinese": false
+      },
+      "published_at": "2026-12-15T18:41:32+08:00",
+      "score": 71.1,
+      "status": "unreleased candidate",
+      "regions": [
+        "tw-hk-mo"
+      ],
+      "game": {
+        "name": "鬼滅之刃 血風劍戟手遊",
+        "release_time": "2027 年春季",
+        "official_site": "",
+        "x_link": "",
+        "servers": [
+          {
+            "name": "台港澳",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "手遊",
+          "手機遊戲",
+          "手機"
+        ],
+        "unreleased": [
+          "將於",
+          "預定"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://p2.bahamut.com.tw/B/2KU/28/04eb77b7f41b44a453f7fa736e21iuw5.JPG",
+      "title_zh": "《鬼滅之刃 血風劍戟手遊》釋出最新宣傳影片 預定 2027 年春季上市",
+      "summary_zh": "在今晚播出的「鬼殺隊報 特別版 -『鬼滅之刃』手機遊戲最新情報 SP-」中，由 Aniplex Inc 發行、GungHo Online Entertainment, Inc. 開發的《鬼滅之刃 血風劍戟手遊》公布了最新宣傳影片，並預告遊戲將於 2027 年春季上市。 &n....",
+      "translation_status": "source_is_chinese",
+      "translated_from_title": "《鬼滅之刃 血風劍戟手遊》釋出最新宣傳影片 預定 2027 年春季上市",
+      "translation_version": 2
+    },
+    {
+      "id": "38cb75c3101f",
+      "title": "營運超過 13 年手機競速遊戲《Drift Spirits》宣布將於明年 2 月終止服務",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=316847",
+      "summary": "BANDAI NAMCO Entertainment 於今日宣布，智慧型手機遊戲《Drift Spirits》已決定在 2027 年 2 月 15 日終止服務。 本作是款操作簡單的 1 對 1 甩尾競速遊戲，當中收錄多種由現實世界的汽車製造商所打造的車輛，玩家可....",
+      "source": {
+        "id": "bahamut",
+        "name": "巴哈姆特 GNN",
+        "language": "zh-Hant",
+        "region_focus": "tw-hk-mo",
+        "allow_non_chinese": false
+      },
+      "published_at": "2026-12-15T18:05:17+08:00",
+      "score": 69.3,
+      "status": "unreleased candidate",
+      "regions": [
+        "tw-hk-mo"
+      ],
+      "game": {
+        "name": "Drift Spirits",
+        "release_time": "2027 年 2 月 15 日",
+        "official_site": "",
+        "x_link": "https://twitter.com/drispi_info/status/2132717907688014310",
+        "servers": [
+          {
+            "name": "台港澳",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "手機遊戲",
+          "手機"
+        ],
+        "unreleased": [
+          "將於"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://p2.bahamut.com.tw/B/2KU/97/9b94a657d2947916f788db6fd521iu15.JPG",
+      "title_zh": "營運超過 13 年手機競速遊戲《Drift Spirits》宣布將於明年 2 月終止服務",
+      "summary_zh": "BANDAI NAMCO Entertainment 於今日宣布，智慧型手機遊戲《Drift Spirits》已決定在 2027 年 2 月 15 日終止服務。 本作是款操作簡單的 1 對 1 甩尾競速遊戲，當中收錄多種由現實世界的汽車製造商所打造的車輛，玩家可....",
+      "translation_status": "source_is_chinese",
+      "translated_from_title": "營運超過 13 年手機競速遊戲《Drift Spirits》宣布將於明年 2 月終止服務",
+      "translation_version": 2
+    },
+    {
+      "id": "c8af72c796de",
+      "title": "グリザイア 集結の百果：配信日決定",
+      "link": "https://appmedia.jp/newgame/80490802",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月15日(火) 【配信日決定】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-15T00:00:00+08:00",
+      "score": 71.1,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "グリザイア 集結の百果",
+        "release_time": "2026年12月21日",
+        "official_site": "https://grisaia-s100.com",
+        "x_link": "https://x.com/grisaia_100",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "配信日決定",
+          "配信日"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/10/main_result-53.webp",
+      "title_zh": "《GRISAIA 集合的百果》：发售日期确定",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月15日，发售日期确定。",
+      "translation_status": "translated_fallback_curated",
+      "translated_from_title": "グリザイア 集結の百果：配信日決定",
+      "translation_version": 2
+    },
     {
       "id": "2552dd94a32c",
       "title": "台灣原創團隊首款作品《我的異能學院 : 對決》明年將於 iOS / Android 雙平台推出",
@@ -785,265 +943,6 @@
       "summary_zh": "AppMedia 新作手游日历更新：2026年12月3日，CBT参加者募集中。",
       "translation_status": "translated_fallback_curated",
       "translated_from_title": "MIRESI：視えない未来：CBT参加者募集中",
-      "translation_version": 2
-    },
-    {
-      "id": "6d95fc4749b1",
-      "title": "初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge：配信日決定",
-      "link": "https://appmedia.jp/newgame/80228662",
-      "summary": "スマホゲーム配信カレンダー更新。2026年12月2日(水) 【配信日決定】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-12-02T00:00:00+08:00",
-      "score": 71.1,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "初音ミク ぐらふぃコレクション なぞの音楽すい星 Re",
-        "release_time": "2026年12月10日",
-        "official_site": "",
-        "x_link": "https://x.com/mikucolle",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "配信日決定",
-          "配信日"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2026/07/miku-remerge_result.webp",
-      "title_zh": "初音未来 图形收藏 谜之音乐彗星 Re:Merge：发售日期确定",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年12月2日，发售日期确定。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge：配信日決定",
-      "translation_version": 2
-    },
-    {
-      "id": "671b44bba343",
-      "title": "雨のちハレ女：配信日決定",
-      "link": "https://appmedia.jp/newgame/80395969",
-      "summary": "スマホゲーム配信カレンダー更新。2026年12月2日(水) 【配信日決定】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-12-02T00:00:00+08:00",
-      "score": 71.1,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "雨のちハレ女",
-        "release_time": "2026年12月17日",
-        "official_site": "https://www.hare-onna.jp/",
-        "x_link": "https://x.com/hareonna_info",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "配信日決定",
-          "配信日"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2026/09/main_result-58.webp",
-      "title_zh": "雨后晴女：发售日期确定",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年12月2日，发售日期确定。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "雨のちハレ女：配信日決定",
-      "translation_version": 2
-    },
-    {
-      "id": "63cd87f65949",
-      "title": "ラグナロク：アドベンチャーズ：配信日決定",
-      "link": "https://appmedia.jp/newgame/80309845",
-      "summary": "スマホゲーム配信カレンダー更新。2026年12月2日(水) 【配信日決定】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-12-02T00:00:00+08:00",
-      "score": 71.1,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "ラグナロク",
-        "release_time": "2026年12月9日",
-        "official_site": "https://ragnarokadv.gungho.jp/",
-        "x_link": "https://x.com/RagnarokAdv_jp",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "配信日決定",
-          "配信日"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2026/08/main_result-35.webp",
-      "title_zh": "仙境传说：冒险者：发售日期确定",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年12月2日，发售日期确定。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "ラグナロク：アドベンチャーズ：配信日決定",
-      "translation_version": 2
-    },
-    {
-      "id": "d53de1ef2b5b",
-      "title": "ネクロマンサー：アンデッド軍団 RPG：配信日決定",
-      "link": "https://appmedia.jp/newgame/80613124",
-      "summary": "スマホゲーム配信カレンダー更新。2026年12月1日(火) 【配信日決定】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-12-02T00:00:00+08:00",
-      "score": 71.1,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "ネクロマンサー",
-        "release_time": "2026年12月3日",
-        "official_site": "",
-        "x_link": "",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "配信日決定",
-          "配信日"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/necromancer_result.webp",
-      "title_zh": "亡灵法师：不死族军团RPG：发售日期确定",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年12月1日，发售日期确定。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "ネクロマンサー：アンデッド軍団 RPG：配信日決定",
-      "translation_version": 2
-    },
-    {
-      "id": "d174af9df7af",
-      "title": "太閤立志伝 乱世立身録：CBT参加者募集中",
-      "link": "https://appmedia.jp/newgame/80576626",
-      "summary": "スマホゲーム配信カレンダー更新。2026年12月2日(水) 【CBT参加者募集中】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-12-02T00:00:00+08:00",
-      "score": 69.3,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "太閤立志伝 乱世立身録",
-        "release_time": "待定",
-        "official_site": "https://taikou-rannsei-jp.bbgame.global/pre",
-        "x_link": "https://x.com/Taikou_Rannsei",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "cbt"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2026/11/taikou-rannsei_result.webp",
-      "title_zh": "太阁立志传 乱世立身录：CBT参加者募集中",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年12月2日，CBT参加者募集中。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "太閤立志伝 乱世立身録：CBT参加者募集中",
       "translation_version": 2
     }
   ],
