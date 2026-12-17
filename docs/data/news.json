@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T18:00:55.770790+08:00",
+  "generated_at": "2026-12-17T10:55:56.461603+08:00",
   "days": 30,
   "retention_days": 14,
   "include_non_chinese": false,
   "date_window": {
-    "start": "2026-12-15T00:00:00+08:00",
-    "end": "2026-12-16T00:00:00+08:00"
+    "start": "2026-12-16T00:00:00+08:00",
+    "end": "2026-12-17T00:00:00+08:00"
   },
   "translation": {
     "enabled": true,
@@ -40,8 +40,112 @@
       "language": "ja"
     }
   ],
-  "count": 17,
+  "count": 16,
   "items": [
+    {
+      "id": "e392a2e0f86c",
+      "title": "薬屋のひとりごと 猫猫のマージパズル：事前登録開始",
+      "link": "https://appmedia.jp/newgame/80612797",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月9日(水) 【事前登録開始】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "score": 71.1,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "薬屋のひとりごと 猫猫のマージパズル",
+        "release_time": "预计 2027年春季",
+        "official_site": "https://kusuriya-maomaji.jp/",
+        "x_link": "https://x.com/kusuriya_mm",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "事前登録",
+          "事前登録"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/maomaji.webp",
+      "translation_status": "translated_fallback_curated",
+      "title_zh": "药屋的独白 喵喵的合并拼图：开启事前预约",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月9日，开启事前预约。",
+      "translated_from_title": "薬屋のひとりごと 猫猫のマージパズル：事前登録開始",
+      "translation_version": 2
+    },
+    {
+      "id": "3ff502de4085",
+      "title": "鬼滅の刃 血風剣戟ロワイアル：事前登録開始",
+      "link": "https://appmedia.jp/newgame/4618531",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月16日(水) 【事前登録開始】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "score": 71.1,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "鬼滅の刃 血風剣戟ロワイアル",
+        "release_time": "预计 2027年春季",
+        "official_site": "https://game.kimetsu.com/app/",
+        "x_link": "https://x.com/KimetsuKengeki",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "事前登録",
+          "事前登録"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2020/03/kimemoba-kv_result.webp",
+      "title_zh": "鬼灭之刃 血风剑戟罗亚尔：开启事前预约",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月16日，开启事前预约。",
+      "translation_status": "translated_fallback_curated",
+      "translated_from_title": "鬼滅の刃 血風剣戟ロワイアル：事前登録開始",
+      "translation_version": 2
+    },
     {
       "id": "a698fa210d6a",
       "title": "《鬼滅之刃 血風劍戟手遊》釋出最新宣傳影片 預定 2027 年春季上市",
@@ -464,58 +568,6 @@
       "translation_version": 2
     },
     {
-      "id": "e392a2e0f86c",
-      "title": "薬屋のひとりごと 猫猫のマージパズル：事前登録開始",
-      "link": "https://appmedia.jp/newgame/80612797",
-      "summary": "スマホゲーム配信カレンダー更新。2026年12月9日(水) 【事前登録開始】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-12-09T00:00:00+08:00",
-      "score": 71.1,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "薬屋のひとりごと 猫猫のマージパズル",
-        "release_time": "预计 2027年春季",
-        "official_site": "https://kusuriya-maomaji.jp/",
-        "x_link": "https://x.com/kusuriya_mm",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "事前登録",
-          "事前登録"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/maomaji.webp",
-      "translation_status": "translated_fallback_curated",
-      "title_zh": "药屋的独白 喵喵的合并拼图：开启事前预约",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年12月9日，开启事前预约。",
-      "translated_from_title": "薬屋のひとりごと 猫猫のマージパズル：事前登録開始",
-      "translation_version": 2
-    },
-    {
       "id": "5ecbf2dd5868",
       "title": "桃源暗鬼 Crimson Inferno：事前登録50万突破",
       "link": "https://appmedia.jp/newgame/78692405",
@@ -840,109 +892,6 @@
       "summary_zh": "AppMedia 新作手游日历更新：2026年12月4日，CBT開催中。",
       "translation_status": "translated_fallback_curated",
       "translated_from_title": "シー オブ レムナンツ：CBT開催中",
-      "translation_version": 2
-    },
-    {
-      "id": "f5fd635de952",
-      "title": "GATE OF GATES：CBT開催中",
-      "link": "https://appmedia.jp/newgame/80576383",
-      "summary": "スマホゲーム配信カレンダー更新。2026年12月3日(木) 【CBT開催中】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-12-03T00:00:00+08:00",
-      "score": 71.1,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "GATE OF GATES",
-        "release_time": "待定",
-        "official_site": "https://brand-gateofgates.webzen.com/ja",
-        "x_link": "https://x.com/GateofGates",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "cbt",
-          "CBT開催"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2026/11/gate-of-gates_result.webp",
-      "title_zh": "GATE OF GATES：CBT開催中",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年12月3日，CBT開催中。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "GATE OF GATES：CBT開催中",
-      "translation_version": 2
-    },
-    {
-      "id": "d21674db0b64",
-      "title": "MIRESI：視えない未来：CBT参加者募集中",
-      "link": "https://appmedia.jp/newgame/79213250",
-      "summary": "スマホゲーム配信カレンダー更新。2026年12月3日(木) 【CBT参加者募集中】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-12-03T00:00:00+08:00",
-      "score": 69.3,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "MIRESI",
-        "release_time": "待定",
-        "official_site": "https://miresi.onstove.com/ja/home",
-        "x_link": "https://x.com/Miresi_jp",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "cbt"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2025/08/main-60_result.webp",
-      "title_zh": "MIRESI：看不见的未来：CBT参加者募集中",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年12月3日，CBT参加者募集中。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "MIRESI：視えない未来：CBT参加者募集中",
       "translation_version": 2
     }
   ],
