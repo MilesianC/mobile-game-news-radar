@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T10:55:56.461603+08:00",
+  "generated_at": "2026-12-18T09:52:00.739376+08:00",
   "days": 30,
   "retention_days": 14,
   "include_non_chinese": false,
   "date_window": {
-    "start": "2026-12-16T00:00:00+08:00",
-    "end": "2026-12-17T00:00:00+08:00"
+    "start": "2026-12-17T00:00:00+08:00",
+    "end": "2026-12-18T00:00:00+08:00"
   },
   "translation": {
     "enabled": true,
@@ -40,8 +40,112 @@
       "language": "ja"
     }
   ],
-  "count": 16,
+  "count": 17,
   "items": [
+    {
+      "id": "414dae041f67",
+      "title": "チェイシング・カレイドライダー：CBT開催中",
+      "link": "https://appmedia.jp/newgame/78756479",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月17日(木) 【CBT開催中】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-17T00:00:00+08:00",
+      "score": 71.1,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "チェイシング・カレイドライダー",
+        "release_time": "待定",
+        "official_site": "https://kaleidorider.com/jp/",
+        "x_link": "https://x.com/kaleidorider_jp",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "cbt",
+          "CBT開催"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2025/04/kaleido-rider.webp",
+      "title_zh": "追逐·卡莱多骑士：CBT開催中",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月17日，CBT開催中。",
+      "translation_status": "translated_fallback_curated",
+      "translated_from_title": "チェイシング・カレイドライダー：CBT開催中",
+      "translation_version": 2
+    },
+    {
+      "id": "2e1122974890",
+      "title": "ヴェンデッタ2：事前登録開始",
+      "link": "https://appmedia.jp/newgame/80661409",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月17日(木) 【事前登録開始】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-17T00:00:00+08:00",
+      "score": 71.1,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "ヴェンデッタ2",
+        "release_time": "待定",
+        "official_site": "https://game.kimetsu.com/app/",
+        "x_link": "https://x.com/KimetsuKengeki",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "事前登録",
+          "事前登録"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/main-86_result_1.webp",
+      "title_zh": "复仇2：开启事前预约",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月17日，开启事前预约。",
+      "translation_status": "translated_fallback_curated",
+      "translated_from_title": "ヴェンデッタ2：事前登録開始",
+      "translation_version": 2
+    },
     {
       "id": "e392a2e0f86c",
       "title": "薬屋のひとりごと 猫猫のマージパズル：事前登録開始",
@@ -840,58 +944,6 @@
       "summary_zh": "HoYoverse 正式推出旗下首款溫馨星球生活模擬遊戲《星布谷地》。遊戲現已於 PC、iOS 和 Android 平台向全球玩家開放，支援三平台互通，預計於 2027 年登陸 Nintendo Switch 2。",
       "translation_status": "source_is_chinese",
       "translated_from_title": "米哈遊生活模擬新作《星布谷地》全球公測開啟，免費遊玩、時裝家具課金制",
-      "translation_version": 2
-    },
-    {
-      "id": "3cac67164702",
-      "title": "シー オブ レムナンツ：CBT開催中",
-      "link": "https://appmedia.jp/newgame/78953966",
-      "summary": "スマホゲーム配信カレンダー更新。2026年12月4日(金) 【CBT開催中】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-12-04T00:00:00+08:00",
-      "score": 71.1,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "シー オブ レムナンツ",
-        "release_time": "预计 2026年",
-        "official_site": "https://www.seaofremnants.com/jp/",
-        "x_link": "https://x.com/seaofremnantsJP",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "cbt",
-          "CBT開催"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2025/06/main_result-9.webp",
-      "title_zh": "遗迹之海：CBT開催中",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年12月4日，CBT開催中。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "シー オブ レムナンツ：CBT開催中",
       "translation_version": 2
     }
   ],
