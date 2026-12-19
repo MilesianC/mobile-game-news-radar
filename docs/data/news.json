@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T09:52:00.739376+08:00",
+  "generated_at": "2026-12-19T09:47:47.721871+08:00",
   "days": 30,
   "retention_days": 14,
   "include_non_chinese": false,
   "date_window": {
-    "start": "2026-12-17T00:00:00+08:00",
-    "end": "2026-12-18T00:00:00+08:00"
+    "start": "2026-12-18T00:00:00+08:00",
+    "end": "2026-12-19T00:00:00+08:00"
   },
   "translation": {
     "enabled": true,
@@ -40,8 +40,164 @@
       "language": "ja"
     }
   ],
-  "count": 17,
+  "count": 19,
   "items": [
+    {
+      "id": "6bc9c02c3147",
+      "title": "《沙發偵探》團隊全新文字推理遊戲《Guesstion：20 問猜謎》開放雙平台預註冊",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317105",
+      "summary": "曾推出《荒漠樂園》、《沙發偵探》的台灣獨立遊戲團隊遊戲熵 Gamtropy 宣布，旗下文字推理手遊《Guesstion：20 問猜謎》已開放 App Store 預訂及 Google Play 預先註冊。 AI 當主持人，一個人也能玩「二十問」 ....",
+      "source": {
+        "id": "bahamut",
+        "name": "巴哈姆特 GNN",
+        "language": "zh-Hant",
+        "region_focus": "tw-hk-mo",
+        "allow_non_chinese": false
+      },
+      "published_at": "2026-12-18T17:54:09+08:00",
+      "score": 69.3,
+      "status": "unreleased candidate",
+      "regions": [
+        "tw-hk-mo"
+      ],
+      "game": {
+        "name": "沙發偵探",
+        "release_time": "",
+        "official_site": "",
+        "x_link": "",
+        "servers": [
+          {
+            "name": "台港澳",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "app store",
+          "google play",
+          "手遊"
+        ],
+        "unreleased": [
+          "預註冊"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://p2.bahamut.com.tw/B/2KU/80/93df99315bd53125db45d1322c21kr05.PNG",
+      "title_zh": "《沙發偵探》團隊全新文字推理遊戲《Guesstion：20 問猜謎》開放雙平台預註冊",
+      "summary_zh": "曾推出《荒漠樂園》、《沙發偵探》的台灣獨立遊戲團隊遊戲熵 Gamtropy 宣布，旗下文字推理手遊《Guesstion：20 問猜謎》已開放 App Store 預訂及 Google Play 預先註冊。 AI 當主持人，一個人也能玩「二十問」 ....",
+      "translation_status": "source_is_chinese",
+      "translated_from_title": "《沙發偵探》團隊全新文字推理遊戲《Guesstion：20 問猜謎》開放雙平台預註冊",
+      "translation_version": 2
+    },
+    {
+      "id": "a1e71e53e7e1",
+      "title": "この素晴らしい世界に祝福を！～この愛すべき街に繁栄を！～：配信日決定",
+      "link": "https://appmedia.jp/newgame/79656887",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月18日(金) 【配信日決定】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "score": 71.1,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "この素晴らしい世界に祝福を！～この愛すべき街に繁栄を！～",
+        "release_time": "2027年2月18日",
+        "official_site": "https://konosuba-machisuba.com/",
+        "x_link": "https://x.com/machisuba",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "配信日決定",
+          "配信日"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/01/machisuba-kv_result.webp",
+      "title_zh": "为美好的世界献上祝福！～愿这座可爱的城市繁荣！～：发售日期确定",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月18日，发售日期确定。",
+      "translation_status": "translated_fallback_curated",
+      "translated_from_title": "この素晴らしい世界に祝福を！～この愛すべき街に繁栄を！～：配信日決定",
+      "translation_version": 2
+    },
+    {
+      "id": "4492557393c8",
+      "title": "幽☆遊☆白書 頂上武術会 -BURNING SPIRIT-：新作発表",
+      "link": "https://appmedia.jp/newgame/80668021",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月18日(金) 【新作発表】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "score": 69.3,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "幽☆遊☆白書 頂上武術会 -BURNING SPIRIT-",
+        "release_time": "待定",
+        "official_site": "",
+        "x_link": "https://x.com/yuhaku_bs",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "新作発表"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/youyoubaishu_result.webp",
+      "title_zh": "幽游白书 巅峰武术大会 -BURNING SPIRIT-：新作公布",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月18日，新作公布。",
+      "translation_status": "translated_fallback_curated",
+      "translated_from_title": "幽☆遊☆白書 頂上武術会 -BURNING SPIRIT-：新作発表",
+      "translation_version": 2
+    },
     {
       "id": "414dae041f67",
       "title": "チェイシング・カレイドライダー：CBT開催中",
@@ -885,65 +1041,6 @@
       "summary_zh": "AppMedia 新作手游日历更新：2026年12月2日，CBT参加者募集中。",
       "translation_status": "translated_fallback_curated",
       "translated_from_title": "マージボールヒーロー：CBT参加者募集中",
-      "translation_version": 2
-    },
-    {
-      "id": "d1bf25769769",
-      "title": "米哈遊生活模擬新作《星布谷地》全球公測開啟，免費遊玩、時裝家具課金制",
-      "link": "https://www.4gamers.com.tw/news/detail/83722/hoyoverse-petit-planet-launch-today",
-      "summary": "HoYoverse 正式推出旗下首款溫馨星球生活模擬遊戲《星布谷地》。遊戲現已於 PC、iOS 和 Android 平台向全球玩家開放，支援三平台互通，預計於 2027 年登陸 Nintendo Switch 2。",
-      "source": {
-        "id": "4gamers",
-        "name": "4Gamers",
-        "language": "zh-Hant",
-        "region_focus": "tw-hk-mo",
-        "allow_non_chinese": false
-      },
-      "published_at": "2026-12-04T11:49:35+08:00",
-      "score": 69.0,
-      "status": "region-gap candidate",
-      "regions": [
-        "global",
-        "tw-hk-mo"
-      ],
-      "game": {
-        "name": "星布谷地",
-        "release_time": "",
-        "official_site": "",
-        "x_link": "",
-        "servers": [
-          {
-            "name": "全球",
-            "url": ""
-          },
-          {
-            "name": "台港澳",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "android",
-          "ios"
-        ],
-        "unreleased": [
-          "預計"
-        ],
-        "region": [
-          "全球"
-        ],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://img.4gamers.com.tw/news-image/65e961d5-2a9c-44e3-a8fd-b85de3cba043.jpg",
-      "title_zh": "米哈遊生活模擬新作《星布谷地》全球公測開啟，免費遊玩、時裝家具課金制",
-      "summary_zh": "HoYoverse 正式推出旗下首款溫馨星球生活模擬遊戲《星布谷地》。遊戲現已於 PC、iOS 和 Android 平台向全球玩家開放，支援三平台互通，預計於 2027 年登陸 Nintendo Switch 2。",
-      "translation_status": "source_is_chinese",
-      "translated_from_title": "米哈遊生活模擬新作《星布谷地》全球公測開啟，免費遊玩、時裝家具課金制",
       "translation_version": 2
     }
   ],
