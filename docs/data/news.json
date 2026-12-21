@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T09:33:17.930540+08:00",
+  "generated_at": "2026-12-21T09:42:55.322796+08:00",
   "days": 30,
   "retention_days": 14,
   "include_non_chinese": false,
   "date_window": {
-    "start": "2026-12-19T00:00:00+08:00",
-    "end": "2026-12-20T00:00:00+08:00"
+    "start": "2026-12-20T00:00:00+08:00",
+    "end": "2026-12-21T00:00:00+08:00"
   },
   "translation": {
     "enabled": true,
@@ -40,7 +40,7 @@
       "language": "ja"
     }
   ],
-  "count": 19,
+  "count": 18,
   "items": [
     {
       "id": "6bc9c02c3147",
@@ -991,64 +991,7 @@
       "summary_zh": "AppMedia 新作手游日历更新：2026年12月8日，CBT参加者募集中。",
       "translated_from_title": "リワインディング・カデンス：CBT参加者募集中",
       "translation_version": 2
-    },
-    {
-      "id": "d7a32c74553a",
-      "title": "マージボールヒーロー：CBT参加者募集中",
-      "link": "https://appmedia.jp/newgame/80620975",
-      "summary": "スマホゲーム配信カレンダー更新。2026年12月2日(水) 【CBT参加者募集中】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-12-07T00:00:00+08:00",
-      "score": 69.3,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "マージボールヒーロー",
-        "release_time": "待定",
-        "official_site": "https://mbh.gnjoy.com/jp/",
-        "x_link": "",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "cbt"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/20261130011235EST_image_1_result.webp",
-      "title_zh": "合并球英雄：CBT参加者募集中",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年12月2日，CBT参加者募集中。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "マージボールヒーロー：CBT参加者募集中",
-      "translation_version": 2
     }
   ],
-  "errors": [
-    {
-      "source": "qooapp",
-      "url": "https://news.qoo-app.com/feed",
-      "error": "no element found: line 1, column 0"
-    }
-  ]
+  "errors": []
 }
