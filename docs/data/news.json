@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T11:38:01.501963+08:00",
+  "generated_at": "2026-12-23T11:00:28.073213+08:00",
   "days": 30,
   "retention_days": 14,
   "include_non_chinese": false,
   "date_window": {
-    "start": "2026-12-21T00:00:00+08:00",
-    "end": "2026-12-22T00:00:00+08:00"
+    "start": "2026-12-22T00:00:00+08:00",
+    "end": "2026-12-23T00:00:00+08:00"
   },
   "translation": {
     "enabled": true,
@@ -40,8 +40,355 @@
       "language": "ja"
     }
   ],
-  "count": 22,
+  "count": 25,
   "items": [
+    {
+      "id": "235078f3efb5",
+      "title": "《單人卡牌狼人：私立爆狼學園》登上 Steam 平台 利用 10 張話語牌組展開心理戰",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317299",
+      "summary": "由日本遊戲開發工作室 GIGABIT GAME LAB 開發的單人卡牌狼人 × 牌組構築冒險新作《單人卡牌狼人：私立爆狼學園》於今（22）日起正式登上 Steam 平台，並計畫將於 Epic Games Store（Windows）、iOS 與 Android 各平台陸續推出。 ....",
+      "source": {
+        "id": "bahamut",
+        "name": "巴哈姆特 GNN",
+        "language": "zh-Hant",
+        "region_focus": "tw-hk-mo",
+        "allow_non_chinese": false
+      },
+      "published_at": "2026-12-22T19:35:19+08:00",
+      "score": 82.8,
+      "status": "region-gap candidate",
+      "regions": [
+        "jp",
+        "tw-hk-mo"
+      ],
+      "game": {
+        "name": "單人卡牌狼人：私立爆狼學園",
+        "release_time": "",
+        "official_site": "",
+        "x_link": "",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          },
+          {
+            "name": "台港澳",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "android",
+          "ios"
+        ],
+        "unreleased": [
+          "將於"
+        ],
+        "region": [
+          "日本"
+        ],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://p2.bahamut.com.tw/B/2KU/48/78b1a3077c4a5715c6196e624e21mf85.JPG",
+      "title_zh": "《單人卡牌狼人：私立爆狼學園》登上 Steam 平台 利用 10 張話語牌組展開心理戰",
+      "summary_zh": "由日本遊戲開發工作室 GIGABIT GAME LAB 開發的單人卡牌狼人 × 牌組構築冒險新作《單人卡牌狼人：私立爆狼學園》於今（22）日起正式登上 Steam 平台，並計畫將於 Epic Games Store（Windows）、iOS 與 Android 各平台陸續推出。 ....",
+      "translation_status": "source_is_chinese",
+      "translated_from_title": "《單人卡牌狼人：私立爆狼學園》登上 Steam 平台 利用 10 張話語牌組展開心理戰",
+      "translation_version": 2
+    },
+    {
+      "id": "2e1122974890",
+      "title": "ヴェンデッタ2：事前登録開始",
+      "link": "https://appmedia.jp/newgame/80661409",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月17日(木) 【事前登録開始】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-22T00:00:00+08:00",
+      "score": 71.1,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "ヴェンデッタ2",
+        "release_time": "待定",
+        "official_site": "https://game.kimetsu.com/app/",
+        "x_link": "https://x.com/KimetsuKengeki",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "事前登録",
+          "事前登録"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/vemdemtta2-kv_result.webp",
+      "title_zh": "复仇2：开启事前预约",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月17日，开启事前预约。",
+      "translation_status": "translated_fallback_curated",
+      "translated_from_title": "ヴェンデッタ2：事前登録開始",
+      "translation_version": 2
+    },
+    {
+      "id": "6409ffbcd5ee",
+      "title": "妖怪少女：勇者の大冒険：事前登録開始",
+      "link": "https://appmedia.jp/newgame/80673952",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月22日(火) 【事前登録開始】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-22T00:00:00+08:00",
+      "score": 71.1,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "妖怪少女",
+        "release_time": "预计 2027年1月",
+        "official_site": "",
+        "x_link": "https://x.com/youkaishoujoJP",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "事前登録",
+          "事前登録"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/youkaishojo_result.webp",
+      "translation_status": "failed: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "cd3b9c00388a",
+      "title": "NARUTO 忍者デュエル：配信時期決定",
+      "link": "https://appmedia.jp/newgame/80479606",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月21日(月) 【配信時期決定】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-22T00:00:00+08:00",
+      "score": 69.3,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "NARUTO 忍者デュエル",
+        "release_time": "预计 2027年",
+        "official_site": "https://naruto-mobilegame.bn-ent.net/",
+        "x_link": "https://x.com/NRTNinjaDuelJP",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "配信時期決定"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/10/main_result-33.webp",
+      "translation_status": "failed: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "70c0af719c88",
+      "title": "駅伝スピリッツ：配信時期決定",
+      "link": "https://appmedia.jp/newgame/80673808",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月22日(火) 【配信時期決定】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-22T00:00:00+08:00",
+      "score": 69.3,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "駅伝スピリッツ",
+        "release_time": "预计 2027年春季",
+        "official_site": "https://tokinets.com/game/ekiden-spirits",
+        "x_link": "https://x.com/Ekiden_Spirits",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "配信時期決定"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/ekiden_result.webp",
+      "translation_status": "failed: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "0d5190a12e7e",
+      "title": "ディフェンスゲームの暴君になった: LAST STAGE：CBT参加者募集中",
+      "link": "https://appmedia.jp/newgame/80673301",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月22日(火) 【CBT参加者募集中】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-22T00:00:00+08:00",
+      "score": 69.3,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "ディフェンスゲームの暴君になった",
+        "release_time": "待定",
+        "official_site": "https://brand-tdglaststage.webzen.com/ja",
+        "x_link": "https://x.com/TDG_LastStageJP",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "cbt"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/last-stage_result.webp",
+      "translation_status": "failed: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "a12991b05df7",
+      "title": "ミリアサンズ：CBT参加者募集中",
+      "link": "https://appmedia.jp/newgame/80671168",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月21日(月) 【CBT参加者募集中】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-22T00:00:00+08:00",
+      "score": 69.3,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "ミリアサンズ",
+        "release_time": "预计 2027年",
+        "official_site": "https://myriasands.nyotagames.com/ja/",
+        "x_link": "https://x.com/MyriaSands_JP",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "cbt"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/myriasands_result.webp",
+      "translation_status": "failed: HTTP Error 429: Too Many Requests"
+    },
     {
       "id": "4492557393c8",
       "title": "幽☆遊☆白書 頂上武術会 -BURNING SPIRIT-：事前登録開始",
@@ -287,54 +634,6 @@
       "translation_status": "failed: HTTP Error 429: Too Many Requests"
     },
     {
-      "id": "cd3b9c00388a",
-      "title": "火影忍者 MOBILE：配信時期決定",
-      "link": "https://appmedia.jp/newgame/80479606",
-      "summary": "スマホゲーム配信カレンダー更新。2026年12月21日(月) 【配信時期決定】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-12-21T00:00:00+08:00",
-      "score": 69.3,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "火影忍者 MOBILE",
-        "release_time": "预计 2027年",
-        "official_site": "https://naruto-mobilegame.bn-ent.net/",
-        "x_link": "https://x.com/NRTNinjaDuelJP",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "mobile",
-          "スマホ"
-        ],
-        "unreleased": [
-          "配信時期決定"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2026/10/main_result-33.webp",
-      "translation_status": "failed: HTTP Error 429: Too Many Requests"
-    },
-    {
       "id": "6bc9c02c3147",
       "title": "《沙發偵探》團隊全新文字推理遊戲《Guesstion：20 問猜謎》開放雙平台預註冊",
       "link": "https://gnn.gamer.com.tw/detail.php?sn=317105",
@@ -489,58 +788,6 @@
       "summary_zh": "AppMedia 新作手游日历更新：2026年12月17日，CBT開催中。",
       "translation_status": "translated_fallback_curated",
       "translated_from_title": "チェイシング・カレイドライダー：CBT開催中",
-      "translation_version": 2
-    },
-    {
-      "id": "2e1122974890",
-      "title": "ヴェンデッタ2：事前登録開始",
-      "link": "https://appmedia.jp/newgame/80661409",
-      "summary": "スマホゲーム配信カレンダー更新。2026年12月17日(木) 【事前登録開始】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-12-17T00:00:00+08:00",
-      "score": 71.1,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "ヴェンデッタ2",
-        "release_time": "待定",
-        "official_site": "https://game.kimetsu.com/app/",
-        "x_link": "https://x.com/KimetsuKengeki",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "事前登録",
-          "事前登録"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/main-86_result_1.webp",
-      "title_zh": "复仇2：开启事前预约",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年12月17日，开启事前预约。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "ヴェンデッタ2：事前登録開始",
       "translation_version": 2
     },
     {
@@ -1066,120 +1313,6 @@
       "summary_zh": "由前散爆網路元老開發者創立的虹吸工作室 12 月 7 日公開全新 3D 競速冒險 RPG《無限速》（Racinfinity），首支宣傳影片帶來實機遊玩畫面，即時戰鬥結合競速玩法，預計推出 PC、iOS 與 Android 版本，即日起在 TAPTAP 招募玩家參與刪擋封測「蓄勢測試」。",
       "translation_status": "source_is_chinese",
       "translated_from_title": "前《少女前線》團隊新作《無限速》首發PV並招募封測 名車化身輪滑美少女飆速打怪",
-      "translation_version": 2
-    },
-    {
-      "id": "5ecbf2dd5868",
-      "title": "桃源暗鬼 Crimson Inferno：事前登録50万突破",
-      "link": "https://appmedia.jp/newgame/78692405",
-      "summary": "スマホゲーム配信カレンダー更新。2026年12月9日(水) 【事前登録50万突破】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-12-09T00:00:00+08:00",
-      "score": 71.1,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "桃源暗鬼 Crimson Inferno",
-        "release_time": "2026年12月15日",
-        "official_site": "https://tougenanki.com2us.com/ja",
-        "x_link": "https://x.com/tougenanki_ci",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "事前登録",
-          "事前登録"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2025/03/Crimson-Inferno_result.webp",
-      "title_zh": "桃源暗鬼 绯红地狱：事前预约突破 50 万",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年12月9日，事前预约突破 50 万。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "桃源暗鬼 Crimson Inferno：事前登録50万突破",
-      "translation_version": 2
-    },
-    {
-      "id": "32e943d11ba7",
-      "title": "開放世界都市RPG《無限大》全新8分鐘預告公開 女版隊長「踹飛俠」亮相 PS5版同步開放預購",
-      "link": "https://www.4gamers.com.tw/news/detail/83801/ananta-new-trailer-release-in-december-2026",
-      "summary": "由網易旗下工作室 Naked Rain Studio 製作、脈動數位發行的都市開放世界 RPG《無限大ANANTA》將於 2027 年 1 月 15 日全球同步上線 PS5、PC、Android 及 iOS 平台。《無限大》全球預約人數已突破 2500 萬，PS5 版本現已開放預購，預購可獲得「預購補給包」，玩家也可在遊戲推出前將《無限大》加入願望清單。",
-      "source": {
-        "id": "4gamers",
-        "name": "4Gamers",
-        "language": "zh-Hant",
-        "region_focus": "tw-hk-mo",
-        "allow_non_chinese": false
-      },
-      "published_at": "2026-12-08T16:49:20+08:00",
-      "score": 73.5,
-      "status": "region-gap candidate",
-      "regions": [
-        "global",
-        "tw-hk-mo"
-      ],
-      "game": {
-        "name": "無限大",
-        "release_time": "將於 2027 年 1 月 15 日",
-        "official_site": "https://www.anantagame.com/zh-cht/",
-        "x_link": "",
-        "servers": [
-          {
-            "name": "全球",
-            "url": ""
-          },
-          {
-            "name": "台港澳",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "android",
-          "ios"
-        ],
-        "unreleased": [
-          "預約",
-          "同步上線",
-          "將於",
-          "公開"
-        ],
-        "region": [
-          "全球"
-        ],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://img.4gamers.com.tw/news-image/e98d6b8b-b6ed-40c4-b649-43189407765b.jpg",
-      "title_zh": "開放世界都市RPG《無限大》全新8分鐘預告公開 女版隊長「踹飛俠」亮相 PS5版同步開放預購",
-      "summary_zh": "由網易旗下工作室 Naked Rain Studio 製作、脈動數位發行的都市開放世界 RPG《無限大ANANTA》將於 2027 年 1 月 15 日全球同步上線 PS5、PC、Android 及 iOS 平台。《無限大》全球預約人數已突破 2500 萬，PS5 版本現已開放預購，預購可獲得「預購補給包」，玩家也可在遊戲推出前將《無限大》加入願望清單。",
-      "translation_status": "source_is_chinese",
-      "translated_from_title": "開放世界都市RPG《無限大》全新8分鐘預告公開 女版隊長「踹飛俠」亮相 PS5版同步開放預購",
       "translation_version": 2
     }
   ],
