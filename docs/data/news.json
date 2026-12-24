@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T11:00:28.073213+08:00",
+  "generated_at": "2026-12-24T10:58:35.997847+08:00",
   "days": 30,
   "retention_days": 14,
   "include_non_chinese": false,
   "date_window": {
-    "start": "2026-12-22T00:00:00+08:00",
-    "end": "2026-12-23T00:00:00+08:00"
+    "start": "2026-12-23T00:00:00+08:00",
+    "end": "2026-12-24T00:00:00+08:00"
   },
   "translation": {
     "enabled": true,
@@ -40,8 +40,373 @@
       "language": "ja"
     }
   ],
-  "count": 25,
+  "count": 30,
   "items": [
+    {
+      "id": "4235e42ff932",
+      "title": "【TpGS 27】台灣獨立開發者打造棒球遊戲《終局棒球》將於 2027 台北電玩展開放現場試玩",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317370",
+      "summary": "台灣獨立開發者 Leo Kuo 歷時兩年多打造的棒球手機遊戲《終局棒球》（Final Inning Baseball），將於 2027 年 1 月 21 日至 24 日參加在南港展覽館 1 館舉辦的台北國際電玩展（Taipei Game Show），並在攤位開放現場試玩。 &nbs....",
+      "source": {
+        "id": "bahamut",
+        "name": "巴哈姆特 GNN",
+        "language": "zh-Hant",
+        "region_focus": "tw-hk-mo",
+        "allow_non_chinese": false
+      },
+      "published_at": "2026-12-23T18:37:40+08:00",
+      "score": 69.3,
+      "status": "unreleased candidate",
+      "regions": [
+        "tw-hk-mo"
+      ],
+      "game": {
+        "name": "終局棒球",
+        "release_time": "將於 2027 年 1 月 21 日",
+        "official_site": "https://final-inning-baseball.com/",
+        "x_link": "",
+        "servers": [
+          {
+            "name": "台港澳",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "手機遊戲",
+          "手機"
+        ],
+        "unreleased": [
+          "將於"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://p2.bahamut.com.tw/B/2KU/36/57a01fd45ceafa77881ec76c0d21n3w5.PNG",
+      "title_zh": "【TpGS 27】台灣獨立開發者打造棒球遊戲《終局棒球》將於 2027 台北電玩展開放現場試玩",
+      "summary_zh": "台灣獨立開發者 Leo Kuo 歷時兩年多打造的棒球手機遊戲《終局棒球》（Final Inning Baseball），將於 2027 年 1 月 21 日至 24 日參加在南港展覽館 1 館舉辦的台北國際電玩展（Taipei Game Show），並在攤位開放現場試玩。 &nbs....",
+      "translation_status": "source_is_chinese",
+      "translated_from_title": "【TpGS 27】台灣獨立開發者打造棒球遊戲《終局棒球》將於 2027 台北電玩展開放現場試玩",
+      "translation_version": 2
+    },
+    {
+      "id": "2b72569e4c6c",
+      "title": "人氣作品改編指令戰鬥 RPG《銀魂 手機 戰鬥編年史》將在上線一年後終止服務",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317361",
+      "summary": "SEGA 今日宣布，iOS / Android 專用角色扮演遊戲《銀魂 手機 戰鬥編年史》（暫譯，銀魂 すまほ ばとるくろにくる）將於 2027 年 2 月 24 日（三）12:00（UTC+9）終止服務。 《銀魂 手機 戰鬥編年史》是一款可以體驗「銀魂」風格的喧....",
+      "source": {
+        "id": "bahamut",
+        "name": "巴哈姆特 GNN",
+        "language": "zh-Hant",
+        "region_focus": "tw-hk-mo",
+        "allow_non_chinese": false
+      },
+      "published_at": "2026-12-23T17:35:24+08:00",
+      "score": 69.3,
+      "status": "unreleased candidate",
+      "regions": [
+        "tw-hk-mo"
+      ],
+      "game": {
+        "name": "銀魂 手機 戰鬥編年史",
+        "release_time": "將於 2027 年 2 月 24 日",
+        "official_site": "",
+        "x_link": "https://twitter.com/gintama_battle/status/2135661941318402100",
+        "servers": [
+          {
+            "name": "台港澳",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "android",
+          "ios",
+          "手機"
+        ],
+        "unreleased": [
+          "將於"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://p2.bahamut.com.tw/B/2KU/98/4997ba7f35e9e172174af84fe01wnwu5.JPG",
+      "title_zh": "人氣作品改編指令戰鬥 RPG《銀魂 手機 戰鬥編年史》將在上線一年後終止服務",
+      "summary_zh": "SEGA 今日宣布，iOS / Android 專用角色扮演遊戲《銀魂 手機 戰鬥編年史》（暫譯，銀魂 すまほ ばとるくろにくる）將於 2027 年 2 月 24 日（三）12:00（UTC+9）終止服務。 《銀魂 手機 戰鬥編年史》是一款可以體驗「銀魂」風格的喧....",
+      "translation_status": "source_is_chinese",
+      "translated_from_title": "人氣作品改編指令戰鬥 RPG《銀魂 手機 戰鬥編年史》將在上線一年後終止服務",
+      "translation_version": 2
+    },
+    {
+      "id": "9afdca634009",
+      "title": "異世界魔王と召喚少女の奴隷魔術 ディアヴロライジング：事前登録開始",
+      "link": "https://appmedia.jp/newgame/80679268",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月23日(水) 【事前登録開始】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-23T00:00:00+08:00",
+      "score": 71.1,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "異世界魔王と召喚少女の奴隷魔術 ディアヴロライジング",
+        "release_time": "预计 2027年",
+        "official_site": "https://g123.jp/game/isekaimaou",
+        "x_link": "https://x.com/isekaimaou_game",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "事前登録",
+          "事前登録"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/sub1_result-118.webp",
+      "title_zh": "异世界魔王与召唤少女的奴隶魔术 迪亚布罗崛起：开启事前预约",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月23日，开启事前预约。",
+      "translation_status": "translated_fallback_curated",
+      "translated_from_title": "異世界魔王と召喚少女の奴隷魔術 ディアヴロライジング：事前登録開始",
+      "translation_version": 2
+    },
+    {
+      "id": "d0afe78f1501",
+      "title": "ドラゴンフュージョン：事前登録開始",
+      "link": "https://appmedia.jp/newgame/80678923",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月23日(水) 【事前登録開始】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-23T00:00:00+08:00",
+      "score": 71.1,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "ドラゴンフュージョン",
+        "release_time": "待定",
+        "official_site": "https://dragon-fusion.com/",
+        "x_link": "https://x.com/DRAGONFUSION_SR",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "事前登録",
+          "事前登録"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/main_result-129.webp",
+      "title_zh": "龙融合：开启事前预约",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月23日，开启事前预约。",
+      "translation_status": "translated_fallback_curated",
+      "translated_from_title": "ドラゴンフュージョン：事前登録開始",
+      "translation_version": 2
+    },
+    {
+      "id": "3ca9795eab23",
+      "title": "ゆるっとくらふと：事前登録開始",
+      "link": "https://appmedia.jp/newgame/80678218",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月23日(水) 【事前登録開始】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-23T00:00:00+08:00",
+      "score": 71.1,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "ゆるっとくらふと",
+        "release_time": "待定",
+        "official_site": "https://yuruttocraft.com/",
+        "x_link": "https://x.com/yurutto_craft",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "事前登録",
+          "事前登録"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/yuruto_result_1.webp",
+      "title_zh": "悠闲手作：开启事前预约",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月23日，开启事前预约。",
+      "translation_status": "translated_fallback_curated",
+      "translated_from_title": "ゆるっとくらふと：事前登録開始",
+      "translation_version": 2
+    },
+    {
+      "id": "daa19a03aa33",
+      "title": "一騎当千 Rival Rumble：事前登録開始",
+      "link": "https://appmedia.jp/newgame/80677702",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月23日(水) 【事前登録開始】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-23T00:00:00+08:00",
+      "score": 71.1,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "一騎当千 Rival Rumble",
+        "release_time": "待定",
+        "official_site": "https://g123.jp/game/ikki",
+        "x_link": "https://x.com/Kabaneri_gameja",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "事前登録",
+          "事前登録"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/sub3_result-97.webp",
+      "title_zh": "一骑当千 Rival Rumble：开启事前预约",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月23日，开启事前预约。",
+      "translation_status": "translated_fallback_curated",
+      "translated_from_title": "一騎当千 Rival Rumble：事前登録開始",
+      "translation_version": 2
+    },
+    {
+      "id": "50b7e9091a3b",
+      "title": "ガンダム ブリッツオーダー：事前登録開始",
+      "link": "https://appmedia.jp/newgame/80485909",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月23日(水) 【事前登録開始】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-23T00:00:00+08:00",
+      "score": 71.1,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "ガンダム ブリッツオーダー",
+        "release_time": "待定",
+        "official_site": "https://gundam-blitzorder.ggame.jp/",
+        "x_link": "https://x.com/GUNBLI_official",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "事前登録",
+          "事前登録"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/10/blitz-order-kv_result.webp",
+      "title_zh": "敢达 闪电突袭：开启事前预约",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月23日，开启事前预约。",
+      "translation_status": "translated_fallback_curated",
+      "translated_from_title": "ガンダム ブリッツオーダー：事前登録開始",
+      "translation_version": 2
+    },
     {
       "id": "235078f3efb5",
       "title": "《單人卡牌狼人：私立爆狼學園》登上 Steam 平台 利用 10 張話語牌組展開心理戰",
@@ -199,7 +564,11 @@
         "notes": "Confirm platform, release state, and target regions before publishing."
       },
       "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/youkaishojo_result.webp",
-      "translation_status": "failed: HTTP Error 429: Too Many Requests"
+      "translation_status": "translated_fallback_curated",
+      "title_zh": "妖怪少女：勇者的大冒险：开启事前预约",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月22日，开启事前预约。",
+      "translated_from_title": "妖怪少女：勇者の大冒険：事前登録開始",
+      "translation_version": 2
     },
     {
       "id": "cd3b9c00388a",
@@ -246,7 +615,11 @@
         "notes": "Confirm platform, release state, and target regions before publishing."
       },
       "image_url": "https://appmedia.jp/wp-content/uploads/2026/10/main_result-33.webp",
-      "translation_status": "failed: HTTP Error 429: Too Many Requests"
+      "translation_status": "translated_fallback_curated",
+      "title_zh": "火影忍者忍者对决：发售时间确定",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月21日，发售时间确定。",
+      "translated_from_title": "NARUTO 忍者デュエル：配信時期決定",
+      "translation_version": 2
     },
     {
       "id": "70c0af719c88",
@@ -293,7 +666,11 @@
         "notes": "Confirm platform, release state, and target regions before publishing."
       },
       "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/ekiden_result.webp",
-      "translation_status": "failed: HTTP Error 429: Too Many Requests"
+      "translation_status": "translated_fallback_curated",
+      "title_zh": "接力赛精神：发售时间确定",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月22日，发售时间确定。",
+      "translated_from_title": "駅伝スピリッツ：配信時期決定",
+      "translation_version": 2
     },
     {
       "id": "0d5190a12e7e",
@@ -340,7 +717,11 @@
         "notes": "Confirm platform, release state, and target regions before publishing."
       },
       "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/last-stage_result.webp",
-      "translation_status": "failed: HTTP Error 429: Too Many Requests"
+      "translation_status": "translated_fallback_curated",
+      "title_zh": "成为防守游戏的暴君：LAST STAGE：CBT参加者募集中",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月22日，CBT参加者募集中。",
+      "translated_from_title": "ディフェンスゲームの暴君になった: LAST STAGE：CBT参加者募集中",
+      "translation_version": 2
     },
     {
       "id": "a12991b05df7",
@@ -387,7 +768,11 @@
         "notes": "Confirm platform, release state, and target regions before publishing."
       },
       "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/myriasands_result.webp",
-      "translation_status": "failed: HTTP Error 429: Too Many Requests"
+      "translation_status": "translated_fallback_curated",
+      "title_zh": "米利亚桑斯：CBT参加者募集中",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月21日，CBT参加者募集中。",
+      "translated_from_title": "ミリアサンズ：CBT参加者募集中",
+      "translation_version": 2
     },
     {
       "id": "4492557393c8",
@@ -435,10 +820,10 @@
         "notes": "Confirm platform, release state, and target regions before publishing."
       },
       "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/main_result-110.webp",
-      "title_zh": "幽游白书 巅峰武术大会 -BURNING SPIRIT-：新作公布",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年12月18日，新作公布。",
-      "translation_status": "failed: HTTP Error 429: Too Many Requests",
-      "translated_from_title": "幽☆遊☆白書 頂上武術会 -BURNING SPIRIT-：新作発表",
+      "title_zh": "幽游白书 巅峰武术大会 -BURNING SPIRIT-：开启事前预约",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月21日，开启事前预约。",
+      "translation_status": "translated_fallback_curated",
+      "translated_from_title": "幽☆遊☆白書 頂上武術会 -BURNING SPIRIT-：事前登録開始",
       "translation_version": 2
     },
     {
@@ -487,7 +872,11 @@
         "notes": "Confirm platform, release state, and target regions before publishing."
       },
       "image_url": "https://appmedia.jp/wp-content/uploads/2026/11/main_result-59.webp",
-      "translation_status": "failed: HTTP Error 429: Too Many Requests"
+      "translation_status": "translated_fallback_curated",
+      "title_zh": "三国志：九州霸业：开启事前预约",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月21日，开启事前预约。",
+      "translated_from_title": "三国志:九州覇業：事前登録開始",
+      "translation_version": 2
     },
     {
       "id": "d37cd6fdd921",
@@ -535,7 +924,11 @@
         "notes": "Confirm platform, release state, and target regions before publishing."
       },
       "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/main_result-115.webp",
-      "translation_status": "failed: HTTP Error 429: Too Many Requests"
+      "translation_status": "translated_fallback_curated",
+      "title_zh": "甲铁城的卡巴内利 钢铁之誓：开启事前预约",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月21日，开启事前预约。",
+      "translated_from_title": "甲鉄城のカバネリ 鋼の誓い：事前登録開始",
+      "translation_version": 2
     },
     {
       "id": "91ea8a6f37b0",
@@ -583,7 +976,11 @@
         "notes": "Confirm platform, release state, and target regions before publishing."
       },
       "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/SKP_PressRelease_P_Main_1920x1080_result.webp",
-      "translation_status": "failed: HTTP Error 429: Too Many Requests"
+      "translation_status": "translated_fallback_curated",
+      "title_zh": "《坂本日常》POCKET：开启事前预约",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月21日，开启事前预约。",
+      "translated_from_title": "SAKAMOTO DAYS POCKET：事前登録開始",
+      "translation_version": 2
     },
     {
       "id": "45041bb93b6a",
@@ -631,7 +1028,11 @@
         "notes": "Confirm platform, release state, and target regions before publishing."
       },
       "image_url": "https://appmedia.jp/wp-content/uploads/2026/07/chensoman2_result.webp",
-      "translation_status": "failed: HTTP Error 429: Too Many Requests"
+      "translation_status": "translated_fallback_curated",
+      "title_zh": "《电锯人》恶魔爆裂：开启事前预约",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月21日，开启事前预约。",
+      "translated_from_title": "チェンソーマン デビルクラッシュ：事前登録開始",
+      "translation_version": 2
     },
     {
       "id": "6bc9c02c3147",
@@ -1209,112 +1610,13 @@
       "translation_status": "translated_fallback_curated",
       "translated_from_title": "ロストオーダー：配信時期決定",
       "translation_version": 2
-    },
-    {
-      "id": "2f598ca2fdbe",
-      "title": "World Rivals Pickleball：CBT参加者募集中",
-      "link": "https://appmedia.jp/newgame/80644831",
-      "summary": "スマホゲーム配信カレンダー更新。2026年12月10日(木) 【CBT参加者募集中】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-12-10T00:00:00+08:00",
-      "score": 69.3,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "World Rivals Pickleball",
-        "release_time": "预计 2027年初旬",
-        "official_site": "https://worldrivalspickleball.com/",
-        "x_link": "https://x.com/WorldRivals_JP",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "cbt"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/main_result-59.webp",
-      "title_zh": "世界匹克球锦标赛：CBT参加者募集中",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年12月10日，CBT参加者募集中。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "World Rivals Pickleball：CBT参加者募集中",
-      "translation_version": 2
-    },
-    {
-      "id": "097c448c97da",
-      "title": "前《少女前線》團隊新作《無限速》首發PV並招募封測 名車化身輪滑美少女飆速打怪",
-      "link": "https://www.4gamers.com.tw/news/detail/83822/racinfinity-revealed-siphon-game-studio-former-girls-frontline-developers-engine-girl-racing-rpg",
-      "summary": "由前散爆網路元老開發者創立的虹吸工作室 12 月 7 日公開全新 3D 競速冒險 RPG《無限速》（Racinfinity），首支宣傳影片帶來實機遊玩畫面，即時戰鬥結合競速玩法，預計推出 PC、iOS 與 Android 版本，即日起在 TAPTAP 招募玩家參與刪擋封測「蓄勢測試」。",
-      "source": {
-        "id": "4gamers",
-        "name": "4Gamers",
-        "language": "zh-Hant",
-        "region_focus": "tw-hk-mo",
-        "allow_non_chinese": false
-      },
-      "published_at": "2026-12-09T11:33:47+08:00",
-      "score": 60.8,
-      "status": "unreleased candidate",
-      "regions": [
-        "tw-hk-mo"
-      ],
-      "game": {
-        "name": "少女前線",
-        "release_time": "12 月 7 日",
-        "official_site": "",
-        "x_link": "https://x.com/Racinfinity_jp/status/2129757795482317168?ref_src=twsrc%5Etfw",
-        "servers": [
-          {
-            "name": "台港澳",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "android",
-          "ios"
-        ],
-        "unreleased": [
-          "預計",
-          "公開",
-          "封測"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://img.4gamers.com.tw/news-image/7ccbd675-b666-4d64-92a1-97b2f5a83e1c.jpg",
-      "title_zh": "前《少女前線》團隊新作《無限速》首發PV並招募封測 名車化身輪滑美少女飆速打怪",
-      "summary_zh": "由前散爆網路元老開發者創立的虹吸工作室 12 月 7 日公開全新 3D 競速冒險 RPG《無限速》（Racinfinity），首支宣傳影片帶來實機遊玩畫面，即時戰鬥結合競速玩法，預計推出 PC、iOS 與 Android 版本，即日起在 TAPTAP 招募玩家參與刪擋封測「蓄勢測試」。",
-      "translation_status": "source_is_chinese",
-      "translated_from_title": "前《少女前線》團隊新作《無限速》首發PV並招募封測 名車化身輪滑美少女飆速打怪",
-      "translation_version": 2
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "qooapp",
+      "url": "https://news.qoo-app.com/feed",
+      "error": "no element found: line 1, column 0"
+    }
+  ]
 }
