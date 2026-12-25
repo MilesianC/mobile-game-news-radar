@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T10:58:35.997847+08:00",
+  "generated_at": "2026-12-25T10:51:06.622200+08:00",
   "days": 30,
   "retention_days": 14,
   "include_non_chinese": false,
   "date_window": {
-    "start": "2026-12-23T00:00:00+08:00",
-    "end": "2026-12-24T00:00:00+08:00"
+    "start": "2026-12-24T00:00:00+08:00",
+    "end": "2026-12-25T00:00:00+08:00"
   },
   "translation": {
     "enabled": true,
@@ -40,8 +40,233 @@
       "language": "ja"
     }
   ],
-  "count": 30,
+  "count": 32,
   "items": [
+    {
+      "id": "48212c03533e",
+      "title": "《Lost Order 落世循跡》開發團隊專訪 談營運型 RPG 新挑戰並透露會評估家用主機版可能性",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317474",
+      "summary": "由日本遊戲公司 Cygames 與旗下子公司 CyDesignation 共同開發的電影級 RPG《LOST ORDER 落世循跡》於日前舉辦的「The Game Awards 2026（TGA 2026）」頒獎典禮上公開最新宣傳影片，宣布將於 2027 年在 Steam、iOS 及 Android 平台以基本....",
+      "source": {
+        "id": "bahamut",
+        "name": "巴哈姆特 GNN",
+        "language": "zh-Hant",
+        "region_focus": "tw-hk-mo",
+        "allow_non_chinese": false
+      },
+      "published_at": "2026-12-24T18:09:07+08:00",
+      "score": 84.6,
+      "status": "region-gap candidate",
+      "regions": [
+        "jp",
+        "tw-hk-mo"
+      ],
+      "game": {
+        "name": "Lost Order 落世循跡",
+        "release_time": "",
+        "official_site": "",
+        "x_link": "",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          },
+          {
+            "name": "台港澳",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "android",
+          "ios"
+        ],
+        "unreleased": [
+          "將於",
+          "公開"
+        ],
+        "region": [
+          "日本"
+        ],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://p2.bahamut.com.tw/B/2KU/09/5607298f194b23e18a42c456c221ns55.WEBP",
+      "title_zh": "《Lost Order 落世循跡》開發團隊專訪 談營運型 RPG 新挑戰並透露會評估家用主機版可能性",
+      "summary_zh": "由日本遊戲公司 Cygames 與旗下子公司 CyDesignation 共同開發的電影級 RPG《LOST ORDER 落世循跡》於日前舉辦的「The Game Awards 2026（TGA 2026）」頒獎典禮上公開最新宣傳影片，宣布將於 2027 年在 Steam、iOS 及 Android 平台以基本....",
+      "translation_status": "source_is_chinese",
+      "translated_from_title": "《Lost Order 落世循跡》開發團隊專訪 談營運型 RPG 新挑戰並透露會評估家用主機版可能性",
+      "translation_version": 2
+    },
+    {
+      "id": "2e1bfdba64d7",
+      "title": "《龍族拼圖》將於明日與電視動畫《火影忍者》展開首次聯動合作",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317472",
+      "summary": "負責線上遊戲企劃、開發、營運、發行的 GungHo Online Entertainment, Inc. 宣布，旗下益智 RPG《龍族拼圖》（iOS / Android）與電視動畫《火影忍者》的首次聯動合作將於 2026 年 12 月 25 日（五）登場。 本....",
+      "source": {
+        "id": "bahamut",
+        "name": "巴哈姆特 GNN",
+        "language": "zh-Hant",
+        "region_focus": "tw-hk-mo",
+        "allow_non_chinese": false
+      },
+      "published_at": "2026-12-24T18:06:33+08:00",
+      "score": 69.3,
+      "status": "unreleased candidate",
+      "regions": [
+        "tw-hk-mo"
+      ],
+      "game": {
+        "name": "龍族拼圖",
+        "release_time": "將於 2026 年 12 月 25 日",
+        "official_site": "",
+        "x_link": "",
+        "servers": [
+          {
+            "name": "台港澳",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "android",
+          "ios"
+        ],
+        "unreleased": [
+          "將於"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://p2.bahamut.com.tw/B/2KU/04/e5b2d21c894825bfa049f85f6421ns05.JPG",
+      "title_zh": "《龍族拼圖》將於明日與電視動畫《火影忍者》展開首次聯動合作",
+      "summary_zh": "負責線上遊戲企劃、開發、營運、發行的 GungHo Online Entertainment, Inc. 宣布，旗下益智 RPG《龍族拼圖》（iOS / Android）與電視動畫《火影忍者》的首次聯動合作將於 2026 年 12 月 25 日（五）登場。 本....",
+      "translation_status": "source_is_chinese",
+      "translated_from_title": "《龍族拼圖》將於明日與電視動畫《火影忍者》展開首次聯動合作",
+      "translation_version": 2
+    },
+    {
+      "id": "a85047d7aa06",
+      "title": "《RO 仙境傳說：放置冒險記》於台港澳開放事前預約 預定 2027 年 1 月正式上線",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317444",
+      "summary": "由 Gravity Game Vision 發行的復古像素風放置 RPG《RO 仙境傳說：放置冒險記》，預計將於 2027 年 1 月份正式登陸臺港澳地區。遊戲目前率先在 App Store 與 Google Play 雙平台開放預約，官方預註冊活動頁面也已同步上線。 官方表示，作為延續經....",
+      "source": {
+        "id": "bahamut",
+        "name": "巴哈姆特 GNN",
+        "language": "zh-Hant",
+        "region_focus": "tw-hk-mo",
+        "allow_non_chinese": false
+      },
+      "published_at": "2026-12-24T17:15:49+08:00",
+      "score": 67.5,
+      "status": "unreleased candidate",
+      "regions": [
+        "tw-hk-mo"
+      ],
+      "game": {
+        "name": "RO 仙境傳說：放置冒險記",
+        "release_time": "",
+        "official_site": "",
+        "x_link": "",
+        "servers": [
+          {
+            "name": "台港澳",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "app store",
+          "google play"
+        ],
+        "unreleased": [
+          "預約",
+          "預註冊",
+          "事前預約",
+          "同步上線",
+          "將於",
+          "預定"
+        ],
+        "region": [
+          "台港澳"
+        ],
+        "exclude": [
+          "活動"
+        ]
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://p2.bahamut.com.tw/B/2KU/39/e5eb647fbc695f79a3e6025ab221nq75.JPG",
+      "title_zh": "《RO 仙境傳說：放置冒險記》於台港澳開放事前預約 預定 2027 年 1 月正式上線",
+      "summary_zh": "由 Gravity Game Vision 發行的復古像素風放置 RPG《RO 仙境傳說：放置冒險記》，預計將於 2027 年 1 月份正式登陸臺港澳地區。遊戲目前率先在 App Store 與 Google Play 雙平台開放預約，官方預註冊活動頁面也已同步上線。 官方表示，作為延續經....",
+      "translation_status": "source_is_chinese",
+      "translated_from_title": "《RO 仙境傳說：放置冒險記》於台港澳開放事前預約 預定 2027 年 1 月正式上線",
+      "translation_version": 2
+    },
+    {
+      "id": "15c6e3b546d8",
+      "title": "SNKクロスオーバー：配信日決定",
+      "link": "https://appmedia.jp/newgame/80597950",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月24日(木) 【配信日決定】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-24T00:00:00+08:00",
+      "score": 71.1,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "SNKクロスオーバー",
+        "release_time": "2026年12月25日",
+        "official_site": "https://www.snkcrossover.indexg.net",
+        "x_link": "https://x.com/SNK_crossover",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "配信日決定",
+          "配信日"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/11/snk-crossover-kv_result.webp",
+      "title_zh": "SNK联动：发售日期确定",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月24日，发售日期确定。",
+      "translation_status": "translated_fallback_curated",
+      "translated_from_title": "SNKクロスオーバー：配信日決定",
+      "translation_version": 2
+    },
     {
       "id": "4235e42ff932",
       "title": "【TpGS 27】台灣獨立開發者打造棒球遊戲《終局棒球》將於 2027 台北電玩展開放現場試玩",
@@ -1503,112 +1728,6 @@
       "summary_zh": "台灣獨立遊戲團隊 Stitches Games 歷經多時研發，即將於 2027 年推出首款作品《我的異能學院：對決》（英文名：ESPER ACADEMY: RIVALS）。官方表示，本作主打將消除遊戲的爽快感與即時對戰結合，讓玩家在每一次對決當中除了要思考出招策略外，還得面臨時間減少與血量的雙重壓力，徹底激發腎....",
       "translation_status": "source_is_chinese",
       "translated_from_title": "台灣原創團隊首款作品《我的異能學院 : 對決》明年將於 iOS / Android 雙平台推出",
-      "translation_version": 2
-    },
-    {
-      "id": "64dfb4fc1d48",
-      "title": "封測後十年再現PC版面貌 Cygames正式發表《LOST ORDER 落世循跡》 Steam 2027 登場",
-      "link": "https://www.4gamers.com.tw/news/detail/83902/cygames-revives-lost-order-rpg-2027",
-      "summary": "《賽馬娘》、《碧藍幻想》開發商 Cygames 於遊戲大獎 2026 期間揭露《LOST ORDER 落世循跡》新預告影片， PC Steam 商店頁面同步公開預定於 2027 年推出，並採用基本遊玩免費制，本作為此前於 2017 結束封測的手機遊戲，但畫面已經完全進化為家用主機水準的電影級 RPG。",
-      "source": {
-        "id": "4gamers",
-        "name": "4Gamers",
-        "language": "zh-Hant",
-        "region_focus": "tw-hk-mo",
-        "allow_non_chinese": false
-      },
-      "published_at": "2026-12-11T14:47:43+08:00",
-      "score": 62.2,
-      "status": "unreleased candidate",
-      "regions": [
-        "tw-hk-mo"
-      ],
-      "game": {
-        "name": "LOST ORDER 落世循跡",
-        "release_time": "",
-        "official_site": "",
-        "x_link": "",
-        "servers": [
-          {
-            "name": "台港澳",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "手機遊戲",
-          "手機"
-        ],
-        "unreleased": [
-          "預定",
-          "公開",
-          "發表",
-          "封測"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://img.4gamers.com.tw/news-image/03ff39f1-a74e-4874-960c-9b603a35705a.jpg",
-      "title_zh": "封測後十年再現PC版面貌 Cygames正式發表《LOST ORDER 落世循跡》 Steam 2027 登場",
-      "summary_zh": "《賽馬娘》、《碧藍幻想》開發商 Cygames 於遊戲大獎 2026 期間揭露《LOST ORDER 落世循跡》新預告影片， PC Steam 商店頁面同步公開預定於 2027 年推出，並採用基本遊玩免費制，本作為此前於 2017 結束封測的手機遊戲，但畫面已經完全進化為家用主機水準的電影級 RPG。",
-      "translation_status": "source_is_chinese",
-      "translated_from_title": "封測後十年再現PC版面貌 Cygames正式發表《LOST ORDER 落世循跡》 Steam 2027 登場",
-      "translation_version": 2
-    },
-    {
-      "id": "835af3d59247",
-      "title": "ロストオーダー：配信時期決定",
-      "link": "https://appmedia.jp/newgame/80649676",
-      "summary": "スマホゲーム配信カレンダー更新。2026年12月11日(金) 【配信時期決定】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-12-11T00:00:00+08:00",
-      "score": 69.3,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "ロストオーダー",
-        "release_time": "预计 2027年",
-        "official_site": "https://lostorder.global/ja/",
-        "x_link": "https://x.com/lostorder_jp",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "配信時期決定"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/LOST-ORDER_result.webp",
-      "title_zh": "流失订单：发售时间确定",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年12月11日，发售时间确定。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "ロストオーダー：配信時期決定",
       "translation_version": 2
     }
   ],
