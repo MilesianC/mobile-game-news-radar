@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T10:51:06.622200+08:00",
+  "generated_at": "2026-12-26T10:41:56.652973+08:00",
   "days": 30,
   "retention_days": 14,
   "include_non_chinese": false,
   "date_window": {
-    "start": "2026-12-24T00:00:00+08:00",
-    "end": "2026-12-25T00:00:00+08:00"
+    "start": "2026-12-25T00:00:00+08:00",
+    "end": "2026-12-26T00:00:00+08:00"
   },
   "translation": {
     "enabled": true,
@@ -42,6 +42,57 @@
   ],
   "count": 32,
   "items": [
+    {
+      "id": "95fc8a43e859",
+      "title": "WonderPaws：CBT参加者募集中",
+      "link": "https://appmedia.jp/newgame/80437108",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月25日(金) 【CBT参加者募集中】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-25T00:00:00+08:00",
+      "score": 69.3,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "WonderPaws",
+        "release_time": "待定",
+        "official_site": "https://www.wonderpawsgame.com/",
+        "x_link": "https://x.com/WonderPawsGame",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "cbt"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/09/main_result-100.webp",
+      "title_zh": "WonderPaws：CBT参加者募集中",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月25日，CBT参加者募集中。",
+      "translation_status": "translated_fallback_curated",
+      "translated_from_title": "WonderPaws：CBT参加者募集中",
+      "translation_version": 2
+    },
     {
       "id": "48212c03533e",
       "title": "《Lost Order 落世循跡》開發團隊專訪 談營運型 RPG 新挑戰並透露會評估家用主機版可能性",
@@ -1676,58 +1727,6 @@
       "summary_zh": "AppMedia 新作手游日历更新：2026年12月15日，发售日期确定。",
       "translation_status": "translated_fallback_curated",
       "translated_from_title": "グリザイア 集結の百果：配信日決定",
-      "translation_version": 2
-    },
-    {
-      "id": "2552dd94a32c",
-      "title": "台灣原創團隊首款作品《我的異能學院 : 對決》明年將於 iOS / Android 雙平台推出",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=316700",
-      "summary": "台灣獨立遊戲團隊 Stitches Games 歷經多時研發，即將於 2027 年推出首款作品《我的異能學院：對決》（英文名：ESPER ACADEMY: RIVALS）。官方表示，本作主打將消除遊戲的爽快感與即時對戰結合，讓玩家在每一次對決當中除了要思考出招策略外，還得面臨時間減少與血量的雙重壓力，徹底激發腎....",
-      "source": {
-        "id": "bahamut",
-        "name": "巴哈姆特 GNN",
-        "language": "zh-Hant",
-        "region_focus": "tw-hk-mo",
-        "allow_non_chinese": false
-      },
-      "published_at": "2026-12-11T18:30:59+08:00",
-      "score": 69.3,
-      "status": "unreleased candidate",
-      "regions": [
-        "tw-hk-mo"
-      ],
-      "game": {
-        "name": "我的異能學院 : 對決",
-        "release_time": "",
-        "official_site": "",
-        "x_link": "",
-        "servers": [
-          {
-            "name": "台港澳",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "android",
-          "ios"
-        ],
-        "unreleased": [
-          "將於"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://p2.bahamut.com.tw/B/2KU/73/e944f17d657402f538f45d98fe21hfd5.PNG",
-      "title_zh": "台灣原創團隊首款作品《我的異能學院 : 對決》明年將於 iOS / Android 雙平台推出",
-      "summary_zh": "台灣獨立遊戲團隊 Stitches Games 歷經多時研發，即將於 2027 年推出首款作品《我的異能學院：對決》（英文名：ESPER ACADEMY: RIVALS）。官方表示，本作主打將消除遊戲的爽快感與即時對戰結合，讓玩家在每一次對決當中除了要思考出招策略外，還得面臨時間減少與血量的雙重壓力，徹底激發腎....",
-      "translation_status": "source_is_chinese",
-      "translated_from_title": "台灣原創團隊首款作品《我的異能學院 : 對決》明年將於 iOS / Android 雙平台推出",
       "translation_version": 2
     }
   ],
