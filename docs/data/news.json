@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T12:30:47.631612+08:00",
+  "generated_at": "2026-12-30T11:09:51.469895+08:00",
   "days": 30,
   "retention_days": 14,
   "include_non_chinese": false,
   "date_window": {
-    "start": "2026-12-28T00:00:00+08:00",
-    "end": "2026-12-29T00:00:00+08:00"
+    "start": "2026-12-29T00:00:00+08:00",
+    "end": "2026-12-30T00:00:00+08:00"
   },
   "translation": {
     "enabled": true,
@@ -42,6 +42,217 @@
   ],
   "count": 32,
   "items": [
+    {
+      "id": "fdb552878469",
+      "title": "多神明放置養成 RPG《天城降神》事前預約啟動 同步釋出遊戲資訊",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317645",
+      "summary": "多神明放置養成 RPG《天城降神》現已啟動 iOS、Google Play（Android）雙平台預約，並公開遊戲世界觀與特色玩法，供玩家參考。 【以下內容為廠商提供資料原文】 《天城降神》世界觀 調查員，你有沒有想過，在雲端之上，還藏著一座從未真正消失的....",
+      "source": {
+        "id": "bahamut",
+        "name": "巴哈姆特 GNN",
+        "language": "zh-Hant",
+        "region_focus": "tw-hk-mo",
+        "allow_non_chinese": false
+      },
+      "published_at": "2026-12-29T16:30:01+08:00",
+      "score": 72.9,
+      "status": "unreleased candidate",
+      "regions": [
+        "tw-hk-mo"
+      ],
+      "game": {
+        "name": "天城降神",
+        "release_time": "",
+        "official_site": "",
+        "x_link": "",
+        "servers": [
+          {
+            "name": "台港澳",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "android",
+          "ios",
+          "google play"
+        ],
+        "unreleased": [
+          "預約",
+          "事前預約",
+          "公開"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://p2.bahamut.com.tw/B/2KU/66/a37972bc336b14ffdfdc7c735621or25.JPG",
+      "title_zh": "多神明放置養成 RPG《天城降神》事前預約啟動 同步釋出遊戲資訊",
+      "summary_zh": "多神明放置養成 RPG《天城降神》現已啟動 iOS、Google Play（Android）雙平台預約，並公開遊戲世界觀與特色玩法，供玩家參考。 【以下內容為廠商提供資料原文】 《天城降神》世界觀 調查員，你有沒有想過，在雲端之上，還藏著一座從未真正消失的....",
+      "translation_status": "source_is_chinese",
+      "translated_from_title": "多神明放置養成 RPG《天城降神》事前預約啟動 同步釋出遊戲資訊",
+      "translation_version": 2
+    },
+    {
+      "id": "3ff502de4085",
+      "title": "鬼滅の刃 血風剣戟ロワイアル：事前登録10万突破",
+      "link": "https://appmedia.jp/newgame/4618531",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月29日(火) 【事前登録10万突破】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-29T00:00:00+08:00",
+      "score": 71.1,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "鬼滅の刃 血風剣戟ロワイアル",
+        "release_time": "预计 2027年春季",
+        "official_site": "https://game.kimetsu.com/app/",
+        "x_link": "https://x.com/KimetsuKengeki",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "事前登録",
+          "事前登録"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2020/03/kimemoba-kv_result.webp",
+      "title_zh": "鬼灭之刃 血风剑戟皇家：事前预约突破 10 万",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月29日，事前预约突破 10 万。",
+      "translation_status": "translated_fallback_curated",
+      "translated_from_title": "鬼滅の刃 血風剣戟ロワイアル：事前登録10万突破",
+      "translation_version": 2
+    },
+    {
+      "id": "eab542fe8b5f",
+      "title": "ODIN Q: VALKYRIE’S CALL：事前登録開始",
+      "link": "https://appmedia.jp/newgame/80591122",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月29日(火) 【事前登録開始】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-29T00:00:00+08:00",
+      "score": 71.1,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "ODIN Q",
+        "release_time": "2027年1月26日",
+        "official_site": "https://odinq.kakaogames.com",
+        "x_link": "https://x.com/ODINQ_JP",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "事前登録",
+          "事前登録"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/11/main_result-65.webp",
+      "title_zh": "ODIN Q：女武神的召唤：开启事前预约",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月29日，开启事前预约。",
+      "translation_status": "translated_fallback_curated",
+      "translated_from_title": "ODIN Q: VALKYRIE’S CALL：事前登録開始",
+      "translation_version": 2
+    },
+    {
+      "id": "a2c378bdea2a",
+      "title": "カピバラパラダイス：事前登録開始",
+      "link": "https://appmedia.jp/newgame/80688169",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月29日(火) 【事前登録開始】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-29T00:00:00+08:00",
+      "score": 71.1,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "カピバラパラダイス",
+        "release_time": "预计 2027年1月",
+        "official_site": "https://capypara.7grp.co.jp/",
+        "x_link": "",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "事前登録",
+          "事前登録"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/kapibala-pre_result.webp",
+      "title_zh": "水豚天堂：开启事前预约",
+      "summary_zh": "AppMedia 新作手游日历更新：2026年12月29日，开启事前预约。",
+      "translation_status": "translated_fallback_curated",
+      "translated_from_title": "カピバラパラダイス：事前登録開始",
+      "translation_version": 2
+    },
     {
       "id": "ed2365aeef12",
       "title": "アルカナディア - Gleam Gatherers -：配信日決定",
@@ -1517,216 +1728,6 @@
       "summary_zh": "AppMedia 新作手游日历更新：2026年12月17日，CBT開催中。",
       "translation_status": "translated_fallback_curated",
       "translated_from_title": "チェイシング・カレイドライダー：CBT開催中",
-      "translation_version": 2
-    },
-    {
-      "id": "e392a2e0f86c",
-      "title": "薬屋のひとりごと 猫猫のマージパズル：事前登録開始",
-      "link": "https://appmedia.jp/newgame/80612797",
-      "summary": "スマホゲーム配信カレンダー更新。2026年12月9日(水) 【事前登録開始】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-12-16T00:00:00+08:00",
-      "score": 71.1,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "薬屋のひとりごと 猫猫のマージパズル",
-        "release_time": "预计 2027年春季",
-        "official_site": "https://kusuriya-maomaji.jp/",
-        "x_link": "https://x.com/kusuriya_mm",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "事前登録",
-          "事前登録"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2026/12/maomaji.webp",
-      "translation_status": "translated_fallback_curated",
-      "title_zh": "药屋的独白 喵喵的合并拼图：开启事前预约",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年12月9日，开启事前预约。",
-      "translated_from_title": "薬屋のひとりごと 猫猫のマージパズル：事前登録開始",
-      "translation_version": 2
-    },
-    {
-      "id": "3ff502de4085",
-      "title": "鬼滅の刃 血風剣戟ロワイアル：事前登録開始",
-      "link": "https://appmedia.jp/newgame/4618531",
-      "summary": "スマホゲーム配信カレンダー更新。2026年12月16日(水) 【事前登録開始】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-12-16T00:00:00+08:00",
-      "score": 71.1,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "鬼滅の刃 血風剣戟ロワイアル",
-        "release_time": "预计 2027年春季",
-        "official_site": "https://game.kimetsu.com/app/",
-        "x_link": "https://x.com/KimetsuKengeki",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "事前登録",
-          "事前登録"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2020/03/kimemoba-kv_result.webp",
-      "title_zh": "鬼灭之刃 血风剑戟罗亚尔：开启事前预约",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年12月16日，开启事前预约。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "鬼滅の刃 血風剣戟ロワイアル：事前登録開始",
-      "translation_version": 2
-    },
-    {
-      "id": "a698fa210d6a",
-      "title": "《鬼滅之刃 血風劍戟手遊》釋出最新宣傳影片 預定 2027 年春季上市",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=316858",
-      "summary": "在今晚播出的「鬼殺隊報 特別版 -『鬼滅之刃』手機遊戲最新情報 SP-」中，由 Aniplex Inc 發行、GungHo Online Entertainment, Inc. 開發的《鬼滅之刃 血風劍戟手遊》公布了最新宣傳影片，並預告遊戲將於 2027 年春季上市。 &n....",
-      "source": {
-        "id": "bahamut",
-        "name": "巴哈姆特 GNN",
-        "language": "zh-Hant",
-        "region_focus": "tw-hk-mo",
-        "allow_non_chinese": false
-      },
-      "published_at": "2026-12-15T18:41:32+08:00",
-      "score": 71.1,
-      "status": "unreleased candidate",
-      "regions": [
-        "tw-hk-mo"
-      ],
-      "game": {
-        "name": "鬼滅之刃 血風劍戟手遊",
-        "release_time": "2027 年春季",
-        "official_site": "",
-        "x_link": "",
-        "servers": [
-          {
-            "name": "台港澳",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "手遊",
-          "手機遊戲",
-          "手機"
-        ],
-        "unreleased": [
-          "將於",
-          "預定"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://p2.bahamut.com.tw/B/2KU/28/04eb77b7f41b44a453f7fa736e21iuw5.JPG",
-      "title_zh": "《鬼滅之刃 血風劍戟手遊》釋出最新宣傳影片 預定 2027 年春季上市",
-      "summary_zh": "在今晚播出的「鬼殺隊報 特別版 -『鬼滅之刃』手機遊戲最新情報 SP-」中，由 Aniplex Inc 發行、GungHo Online Entertainment, Inc. 開發的《鬼滅之刃 血風劍戟手遊》公布了最新宣傳影片，並預告遊戲將於 2027 年春季上市。 &n....",
-      "translation_status": "source_is_chinese",
-      "translated_from_title": "《鬼滅之刃 血風劍戟手遊》釋出最新宣傳影片 預定 2027 年春季上市",
-      "translation_version": 2
-    },
-    {
-      "id": "38cb75c3101f",
-      "title": "營運超過 13 年手機競速遊戲《Drift Spirits》宣布將於明年 2 月終止服務",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=316847",
-      "summary": "BANDAI NAMCO Entertainment 於今日宣布，智慧型手機遊戲《Drift Spirits》已決定在 2027 年 2 月 15 日終止服務。 本作是款操作簡單的 1 對 1 甩尾競速遊戲，當中收錄多種由現實世界的汽車製造商所打造的車輛，玩家可....",
-      "source": {
-        "id": "bahamut",
-        "name": "巴哈姆特 GNN",
-        "language": "zh-Hant",
-        "region_focus": "tw-hk-mo",
-        "allow_non_chinese": false
-      },
-      "published_at": "2026-12-15T18:05:17+08:00",
-      "score": 69.3,
-      "status": "unreleased candidate",
-      "regions": [
-        "tw-hk-mo"
-      ],
-      "game": {
-        "name": "Drift Spirits",
-        "release_time": "2027 年 2 月 15 日",
-        "official_site": "",
-        "x_link": "https://twitter.com/drispi_info/status/2132717907688014310",
-        "servers": [
-          {
-            "name": "台港澳",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "手機遊戲",
-          "手機"
-        ],
-        "unreleased": [
-          "將於"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://p2.bahamut.com.tw/B/2KU/97/9b94a657d2947916f788db6fd521iu15.JPG",
-      "title_zh": "營運超過 13 年手機競速遊戲《Drift Spirits》宣布將於明年 2 月終止服務",
-      "summary_zh": "BANDAI NAMCO Entertainment 於今日宣布，智慧型手機遊戲《Drift Spirits》已決定在 2027 年 2 月 15 日終止服務。 本作是款操作簡單的 1 對 1 甩尾競速遊戲，當中收錄多種由現實世界的汽車製造商所打造的車輛，玩家可....",
-      "translation_status": "source_is_chinese",
-      "translated_from_title": "營運超過 13 年手機競速遊戲《Drift Spirits》宣布將於明年 2 月終止服務",
       "translation_version": 2
     }
   ],
