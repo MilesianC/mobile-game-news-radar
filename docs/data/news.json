@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T11:09:51.469895+08:00",
+  "generated_at": "2026-12-31T11:15:40.538821+08:00",
   "days": 30,
   "retention_days": 14,
   "include_non_chinese": false,
   "date_window": {
-    "start": "2026-12-29T00:00:00+08:00",
-    "end": "2026-12-30T00:00:00+08:00"
+    "start": "2026-12-30T00:00:00+08:00",
+    "end": "2026-12-31T00:00:00+08:00"
   },
   "translation": {
     "enabled": true,
@@ -42,6 +42,53 @@
   ],
   "count": 32,
   "items": [
+    {
+      "id": "912243375c41",
+      "title": "スタートゥユー：CBT参加者募集中",
+      "link": "https://appmedia.jp/newgame/79702001",
+      "summary": "スマホゲーム配信カレンダー更新。2026年12月30日(水) 【CBT参加者募集中】",
+      "source": {
+        "id": "appmedia",
+        "name": "AppMedia 新作手游日历",
+        "language": "ja",
+        "region_focus": "jp",
+        "allow_non_chinese": true
+      },
+      "published_at": "2026-12-30T00:00:00+08:00",
+      "score": 69.3,
+      "status": "unreleased candidate",
+      "regions": [
+        "jp"
+      ],
+      "game": {
+        "name": "スタートゥユー",
+        "release_time": "待定",
+        "official_site": "https://startou.elementagames.com/ja-jp",
+        "x_link": "https://x.com/StarToU_JP",
+        "servers": [
+          {
+            "name": "日本",
+            "url": ""
+          }
+        ]
+      },
+      "signals": {
+        "mobile": [
+          "スマホ"
+        ],
+        "unreleased": [
+          "cbt"
+        ],
+        "region": [],
+        "exclude": []
+      },
+      "review": {
+        "needed": true,
+        "notes": "Confirm platform, release state, and target regions before publishing."
+      },
+      "image_url": "https://appmedia.jp/wp-content/uploads/2026/08/sub1_result-52.webp",
+      "translation_status": "failed: HTTP Error 429: Too Many Requests"
+    },
     {
       "id": "fdb552878469",
       "title": "多神明放置養成 RPG《天城降神》事前預約啟動 同步釋出遊戲資訊",
@@ -1677,65 +1724,7 @@
       "translation_status": "translated_fallback_curated",
       "translated_from_title": "この素晴らしい世界に祝福を！～この愛すべき街に繁栄を！～：配信日決定",
       "translation_version": 2
-    },
-    {
-      "id": "414dae041f67",
-      "title": "チェイシング・カレイドライダー：CBT開催中",
-      "link": "https://appmedia.jp/newgame/78756479",
-      "summary": "スマホゲーム配信カレンダー更新。2026年12月17日(木) 【CBT開催中】",
-      "source": {
-        "id": "appmedia",
-        "name": "AppMedia 新作手游日历",
-        "language": "ja",
-        "region_focus": "jp",
-        "allow_non_chinese": true
-      },
-      "published_at": "2026-12-17T00:00:00+08:00",
-      "score": 71.1,
-      "status": "unreleased candidate",
-      "regions": [
-        "jp"
-      ],
-      "game": {
-        "name": "チェイシング・カレイドライダー",
-        "release_time": "待定",
-        "official_site": "https://kaleidorider.com/jp/",
-        "x_link": "https://x.com/kaleidorider_jp",
-        "servers": [
-          {
-            "name": "日本",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "スマホ"
-        ],
-        "unreleased": [
-          "cbt",
-          "CBT開催"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://appmedia.jp/wp-content/uploads/2025/04/kaleido-rider.webp",
-      "title_zh": "追逐·卡莱多骑士：CBT開催中",
-      "summary_zh": "AppMedia 新作手游日历更新：2026年12月17日，CBT開催中。",
-      "translation_status": "translated_fallback_curated",
-      "translated_from_title": "チェイシング・カレイドライダー：CBT開催中",
-      "translation_version": 2
     }
   ],
-  "errors": [
-    {
-      "source": "qooapp",
-      "url": "https://news.qoo-app.com/feed",
-      "error": "no element found: line 1, column 0"
-    }
-  ]
+  "errors": []
 }
