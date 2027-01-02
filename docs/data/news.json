@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-01T11:25:07.464661+08:00",
+  "generated_at": "2027-01-02T10:59:48.287234+08:00",
   "days": 30,
   "retention_days": 14,
   "include_non_chinese": false,
   "date_window": {
-    "start": "2026-12-31T00:00:00+08:00",
-    "end": "2027-01-01T00:00:00+08:00"
+    "start": "2027-01-01T00:00:00+08:00",
+    "end": "2027-01-02T00:00:00+08:00"
   },
   "translation": {
     "enabled": true,
@@ -40,7 +40,7 @@
       "language": "ja"
     }
   ],
-  "count": 33,
+  "count": 32,
   "items": [
     {
       "id": "2dcc0bee4a39",
@@ -1728,59 +1728,6 @@
       "title_zh": "《电锯人》恶魔爆裂：开启事前预约",
       "summary_zh": "AppMedia 新作手游日历更新：2026年12月21日，开启事前预约。",
       "translated_from_title": "チェンソーマン デビルクラッシュ：事前登録開始",
-      "translation_version": 2
-    },
-    {
-      "id": "6bc9c02c3147",
-      "title": "《沙發偵探》團隊全新文字推理遊戲《Guesstion：20 問猜謎》開放雙平台預註冊",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317105",
-      "summary": "曾推出《荒漠樂園》、《沙發偵探》的台灣獨立遊戲團隊遊戲熵 Gamtropy 宣布，旗下文字推理手遊《Guesstion：20 問猜謎》已開放 App Store 預訂及 Google Play 預先註冊。 AI 當主持人，一個人也能玩「二十問」 ....",
-      "source": {
-        "id": "bahamut",
-        "name": "巴哈姆特 GNN",
-        "language": "zh-Hant",
-        "region_focus": "tw-hk-mo",
-        "allow_non_chinese": false
-      },
-      "published_at": "2026-12-18T17:54:09+08:00",
-      "score": 69.3,
-      "status": "unreleased candidate",
-      "regions": [
-        "tw-hk-mo"
-      ],
-      "game": {
-        "name": "沙發偵探",
-        "release_time": "",
-        "official_site": "",
-        "x_link": "",
-        "servers": [
-          {
-            "name": "台港澳",
-            "url": ""
-          }
-        ]
-      },
-      "signals": {
-        "mobile": [
-          "app store",
-          "google play",
-          "手遊"
-        ],
-        "unreleased": [
-          "預註冊"
-        ],
-        "region": [],
-        "exclude": []
-      },
-      "review": {
-        "needed": true,
-        "notes": "Confirm platform, release state, and target regions before publishing."
-      },
-      "image_url": "https://p2.bahamut.com.tw/B/2KU/80/93df99315bd53125db45d1322c21kr05.PNG",
-      "title_zh": "《沙發偵探》團隊全新文字推理遊戲《Guesstion：20 問猜謎》開放雙平台預註冊",
-      "summary_zh": "曾推出《荒漠樂園》、《沙發偵探》的台灣獨立遊戲團隊遊戲熵 Gamtropy 宣布，旗下文字推理手遊《Guesstion：20 問猜謎》已開放 App Store 預訂及 Google Play 預先註冊。 AI 當主持人，一個人也能玩「二十問」 ....",
-      "translation_status": "source_is_chinese",
-      "translated_from_title": "《沙發偵探》團隊全新文字推理遊戲《Guesstion：20 問猜謎》開放雙平台預註冊",
       "translation_version": 2
     }
   ],
